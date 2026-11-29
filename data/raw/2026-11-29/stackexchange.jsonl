@@ -28,3 +28,63 @@
 {"keyword": "The difference between nesting resources, modules, and scope in rails", "platform": "stackexchange", "value": -4.0, "timestamp": "1795797657"}
 {"keyword": "Difference between __class__ and self.__class__ in instance method", "platform": "stackexchange", "value": 3.0, "timestamp": "1795794606"}
 {"keyword": "I narrowed a segfault to 22 lines of code, but I already accounted for null terminators in dynamic m", "platform": "stackexchange", "value": 14.0, "timestamp": "1795660350"}
+{"keyword": "Error with wheel while trying to install pygame", "platform": "stackexchange", "value": 1.0, "timestamp": "1795916545"}
+{"keyword": "How can I launch a GUI child process as the original interactive Windows user from an elevated Node.", "platform": "stackexchange", "value": -2.0, "timestamp": "1795912761"}
+{"keyword": "Google Calendar API v3 — Secondary calendar returns an owner ACL matching its own resource ID", "platform": "stackexchange", "value": -3.0, "timestamp": "1795911373"}
+{"keyword": "Gas Molecular Dynamics Particle Annihilation Despite 1fs and 0.5fs Timesteps", "platform": "stackexchange", "value": 0.0, "timestamp": "1795893974"}
+{"keyword": "Apache can&#39;t follow symlink it has access to", "platform": "stackexchange", "value": -5.0, "timestamp": "1795904663"}
+{"keyword": "AADSTS700213 &quot;No matching federated identity record found&quot; in GitHub Actions azure/login –", "platform": "stackexchange", "value": -2.0, "timestamp": "1795900887"}
+{"keyword": "Trying to write a console app in Kotlin, getting errors", "platform": "stackexchange", "value": -7.0, "timestamp": "1795889918"}
+{"keyword": "C++ error: no matching function for call to ‘construct_at", "platform": "stackexchange", "value": -4.0, "timestamp": "1795890864"}
+{"keyword": "Why can I not git-ignore &quot;androidTestResultsUserPreferences.xml&quot;?", "platform": "stackexchange", "value": -5.0, "timestamp": "1795899416"}
+{"keyword": "Generic-Type Linked Lists with void Pointers and memcpy", "platform": "stackexchange", "value": 1.0, "timestamp": "1795865247"}
+{"keyword": "Which is the best way to use Google Sans on my Android Compose app?", "platform": "stackexchange", "value": -1.0, "timestamp": "1795873820"}
+{"keyword": "Why do my training and testing DataFrames have different columns after using pd.get_dummies()?", "platform": "stackexchange", "value": 2.0, "timestamp": "1795890586"}
+{"keyword": "defineSitemapSchema Loop Image Error Nuxt Content, Nuxt Seo", "platform": "stackexchange", "value": 0.0, "timestamp": "1795882753"}
+{"keyword": "How to `git revert` with a dirty tree/unstaged changes?", "platform": "stackexchange", "value": -4.0, "timestamp": "1795889306"}
+{"keyword": "Is it possible to get a pointer to the current function using a macro in C?", "platform": "stackexchange", "value": 7.0, "timestamp": "1795809846"}
+{"keyword": "CreateProcessWithTokenW fails with Access Denied", "platform": "stackexchange", "value": 0.0, "timestamp": "1795864171"}
+{"keyword": "How to make an element ignore overflow:hidden property of a higher-level ancestor", "platform": "stackexchange", "value": 0.0, "timestamp": "1795883680"}
+{"keyword": "Converting any PDF to PDF/X-4 format in a FOSS workflow", "platform": "stackexchange", "value": -1.0, "timestamp": "1795882787"}
+{"keyword": "Is it undefined behavior if const member function changes *this through its argument?", "platform": "stackexchange", "value": 8.0, "timestamp": "1795774106"}
+{"keyword": "retrieving all comments on posts", "platform": "stackexchange", "value": -3.0, "timestamp": "1795884871"}
+{"keyword": "Understanding ESP32S3 progmem", "platform": "stackexchange", "value": -1.0, "timestamp": "1795880551"}
+{"keyword": "Android 12 - location permission", "platform": "stackexchange", "value": 1.0, "timestamp": "1795883432"}
+{"keyword": "After upgrade to Gradle 9.9.1, getting &quot;Supplied proguard configuration does not exist&quot; er", "platform": "stackexchange", "value": 0.0, "timestamp": "1795874776"}
+{"keyword": "Making whiptail usable with a non-color xterm", "platform": "stackexchange", "value": -5.0, "timestamp": "1795879210"}
+{"keyword": "How to deal with distributed caching and kafka outbox pattern", "platform": "stackexchange", "value": 0.0, "timestamp": "1795874631"}
+{"keyword": "GTK window shows up as a black box with a grey box inside when running in Windows", "platform": "stackexchange", "value": -4.0, "timestamp": "1795823821"}
+{"keyword": "`fmap` is to `=&lt;&lt;` what `mapM` is to...?", "platform": "stackexchange", "value": 2.0, "timestamp": "1795862772"}
+{"keyword": "In an A* algorithm how to find the min f value contained in a list of classes", "platform": "stackexchange", "value": 2.0, "timestamp": "1795832729"}
+{"keyword": "I narrowed a segfault to 22 lines of code, but I already accounted for null terminators in dynamic m", "platform": "stackexchange", "value": 14.0, "timestamp": "1795660350"}
+{"keyword": "Heredoc Bash syntax", "platform": "stackexchange", "value": 3.0, "timestamp": "1795774222"}
+{"keyword": "Error with wheel while trying to install pygame", "platform": "stackexchange", "value": 1.0, "timestamp": "1795916545"}
+{"keyword": "How can I launch a GUI child process as the original interactive Windows user from an elevated Node.", "platform": "stackexchange", "value": -1.0, "timestamp": "1795912761"}
+{"keyword": "Google Calendar API v3 — Secondary calendar returns an owner ACL matching its own resource ID", "platform": "stackexchange", "value": -3.0, "timestamp": "1795911373"}
+{"keyword": "Gas Molecular Dynamics Particle Annihilation Despite 1fs and 0.5fs Timesteps", "platform": "stackexchange", "value": 0.0, "timestamp": "1795893974"}
+{"keyword": "Apache can&#39;t follow symlink it has access to", "platform": "stackexchange", "value": -5.0, "timestamp": "1795904663"}
+{"keyword": "AADSTS700213 &quot;No matching federated identity record found&quot; in GitHub Actions azure/login –", "platform": "stackexchange", "value": -2.0, "timestamp": "1795900887"}
+{"keyword": "Trying to write a console app in Kotlin, getting errors", "platform": "stackexchange", "value": -7.0, "timestamp": "1795889918"}
+{"keyword": "C++ error: no matching function for call to ‘construct_at", "platform": "stackexchange", "value": -4.0, "timestamp": "1795890864"}
+{"keyword": "Why can I not git-ignore &quot;androidTestResultsUserPreferences.xml&quot;?", "platform": "stackexchange", "value": -5.0, "timestamp": "1795899416"}
+{"keyword": "Generic-Type Linked Lists with void Pointers and memcpy", "platform": "stackexchange", "value": 1.0, "timestamp": "1795865247"}
+{"keyword": "Which is the best way to use Google Sans on my Android Compose app?", "platform": "stackexchange", "value": -1.0, "timestamp": "1795873820"}
+{"keyword": "Why do my training and testing DataFrames have different columns after using pd.get_dummies()?", "platform": "stackexchange", "value": 2.0, "timestamp": "1795890586"}
+{"keyword": "defineSitemapSchema Loop Image Error Nuxt Content, Nuxt Seo", "platform": "stackexchange", "value": 0.0, "timestamp": "1795882753"}
+{"keyword": "How to `git revert` with a dirty tree/unstaged changes?", "platform": "stackexchange", "value": -4.0, "timestamp": "1795889306"}
+{"keyword": "Is it possible to get a pointer to the current function using a macro in C?", "platform": "stackexchange", "value": 7.0, "timestamp": "1795809846"}
+{"keyword": "CreateProcessWithTokenW fails with Access Denied", "platform": "stackexchange", "value": 0.0, "timestamp": "1795864171"}
+{"keyword": "How to make an element ignore overflow:hidden property of a higher-level ancestor", "platform": "stackexchange", "value": 0.0, "timestamp": "1795883680"}
+{"keyword": "Converting any PDF to PDF/X-4 format in a FOSS workflow", "platform": "stackexchange", "value": -1.0, "timestamp": "1795882787"}
+{"keyword": "Is it undefined behavior if const member function changes *this through its argument?", "platform": "stackexchange", "value": 8.0, "timestamp": "1795774106"}
+{"keyword": "retrieving all comments on posts", "platform": "stackexchange", "value": -3.0, "timestamp": "1795884871"}
+{"keyword": "Understanding ESP32S3 progmem", "platform": "stackexchange", "value": -1.0, "timestamp": "1795880551"}
+{"keyword": "Android 12 - location permission", "platform": "stackexchange", "value": 1.0, "timestamp": "1795883432"}
+{"keyword": "After upgrade to Gradle 9.9.1, getting &quot;Supplied proguard configuration does not exist&quot; er", "platform": "stackexchange", "value": 0.0, "timestamp": "1795874776"}
+{"keyword": "Making whiptail usable with a non-color xterm", "platform": "stackexchange", "value": -5.0, "timestamp": "1795879210"}
+{"keyword": "How to deal with distributed caching and kafka outbox pattern", "platform": "stackexchange", "value": 0.0, "timestamp": "1795874631"}
+{"keyword": "GTK window shows up as a black box with a grey box inside when running in Windows", "platform": "stackexchange", "value": -4.0, "timestamp": "1795823821"}
+{"keyword": "`fmap` is to `=&lt;&lt;` what `mapM` is to...?", "platform": "stackexchange", "value": 2.0, "timestamp": "1795862772"}
+{"keyword": "In an A* algorithm how to find the min f value contained in a list of classes", "platform": "stackexchange", "value": 2.0, "timestamp": "1795832729"}
+{"keyword": "I narrowed a segfault to 22 lines of code, but I already accounted for null terminators in dynamic m", "platform": "stackexchange", "value": 14.0, "timestamp": "1795660350"}
+{"keyword": "Heredoc Bash syntax", "platform": "stackexchange", "value": 3.0, "timestamp": "1795774222"}

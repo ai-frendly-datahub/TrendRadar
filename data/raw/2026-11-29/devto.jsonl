@@ -58,3 +58,123 @@
 {"keyword": "Meet Homo promptus", "platform": "devto", "value": 13.0, "timestamp": "2026-11-28T11:20:52Z"}
 {"keyword": "I measured the context cost of 13,658 live MCP servers — most are cheap, a few eat your whole window", "platform": "devto", "value": 5.0, "timestamp": "2026-11-28T07:09:59Z"}
 {"keyword": "Stop Eating Your AI Coding Bill: Parsing Claude Code, Codex & Gemini Logs into Client Invoices (Zero", "platform": "devto", "value": 5.0, "timestamp": "2026-11-27T23:53:57Z"}
+{"keyword": "I Opened My Diary to Solve His Problem. He Didn't Expect What He Saw.", "platform": "devto", "value": 50.0, "timestamp": "2026-11-28T05:28:31Z"}
+{"keyword": "What If Every AI Model Was a Pokémon? I Built It.", "platform": "devto", "value": 28.0, "timestamp": "2026-11-28T10:30:51Z"}
+{"keyword": "30 minutes, they said 😅", "platform": "devto", "value": 39.0, "timestamp": "2026-11-28T08:27:17Z"}
+{"keyword": "One Developer, Five Roles", "platform": "devto", "value": 40.0, "timestamp": "2026-11-28T07:56:39Z"}
+{"keyword": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.", "platform": "devto", "value": 16.0, "timestamp": "2026-11-28T19:08:58Z"}
+{"keyword": "Per My Last Email.", "platform": "devto", "value": 13.0, "timestamp": "2026-11-28T05:16:00Z"}
+{"keyword": "I put a ghost on Kiro's Approve button", "platform": "devto", "value": 8.0, "timestamp": "2026-11-28T14:41:02Z"}
+{"keyword": "Can AI agents maintain our software architecture documentation?", "platform": "devto", "value": 1.0, "timestamp": "2026-11-28T19:36:20Z"}
+{"keyword": "I'm an AI engineer in Egypt. Here's what I've actually built.", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T22:39:04Z"}
+{"keyword": "Build a Portfolio That Opens Doors and Launch It as a Website with AI.", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T15:11:06Z"}
+{"keyword": "I killed a SQLite writer mid-commit to see what would survive", "platform": "devto", "value": 1.0, "timestamp": "2026-11-28T11:00:00Z"}
+{"keyword": "Day 94: A State File Is Not the Cloud and an Empty String That Deleted Something", "platform": "devto", "value": 19.0, "timestamp": "2026-11-28T09:00:00Z"}
+{"keyword": "Point Claude Code at a Local Model With Ollama, in Its Own Worktree, With No API Bill", "platform": "devto", "value": 4.0, "timestamp": "2026-11-28T13:08:40Z"}
+{"keyword": "One Shell Command Kept Calling Itself Until My PC Froze: Stopping Known Mistakes with Claude Code Ho", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T05:39:11Z"}
+{"keyword": "Give me 5 minutes per test and I'll show you if it can fail", "platform": "devto", "value": 3.0, "timestamp": "2026-11-28T07:00:00Z"}
+{"keyword": "My AI agent said it was done. My Mac's fans disagreed.", "platform": "devto", "value": 1.0, "timestamp": "2026-11-28T07:24:24Z"}
+{"keyword": "C# 15 Unpacked: Closed Hierarchies, the Members-Only Club for Your Classes", "platform": "devto", "value": 19.0, "timestamp": "2026-11-28T11:07:13Z"}
+{"keyword": "Reading Apple Silicon temperatures, watts and clocks without sudo", "platform": "devto", "value": 0.0, "timestamp": "2026-11-29T01:17:05Z"}
+{"keyword": "A Million Rows and Live Excel Formulas, Inside Your Own App", "platform": "devto", "value": 6.0, "timestamp": "2026-11-28T14:17:51Z"}
+{"keyword": "Native WebMCP or a Polyfill? Build a Comparison You Can Trust", "platform": "devto", "value": 8.0, "timestamp": "2026-11-28T15:09:00Z"}
+{"keyword": "Your MCP tool is an API for an unreliable caller", "platform": "devto", "value": 4.0, "timestamp": "2026-11-28T16:47:07Z"}
+{"keyword": "Knuth's moratorium on error reports: what his page says, why repeats cost time, and what curl and th", "platform": "devto", "value": 1.0, "timestamp": "2026-11-28T20:00:00Z"}
+{"keyword": "Back to Programming: One Year, Three Continents, and a Little Rust", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T21:21:48Z"}
+{"keyword": "Building An AI Chat Interface In Public: Live Travel & Maps, a 3D Chemistry Lab, Async Media, and Ho", "platform": "devto", "value": 9.0, "timestamp": "2026-11-28T13:28:20Z"}
+{"keyword": "Your Agent Said “Done.” The Contract Wasn’t Searchable Yet.", "platform": "devto", "value": 13.0, "timestamp": "2026-11-28T18:23:25Z"}
+{"keyword": "Oompa Loompas, Hawkeye, and the Hulk: How I Route Three LLMs to Crush Token Costs", "platform": "devto", "value": 5.0, "timestamp": "2026-11-29T00:25:36Z"}
+{"keyword": "A walker, a horse, a car and a flying ray: movement in a WebGL2 engine where everything is code", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T08:03:32Z"}
+{"keyword": "I gave Claude Code a poisoned setup guide. What stopped it, and what would not have", "platform": "devto", "value": 7.0, "timestamp": "2026-11-28T15:43:54Z"}
+{"keyword": "Meet Homo promptus", "platform": "devto", "value": 13.0, "timestamp": "2026-11-28T11:20:52Z"}
+{"keyword": "I measured the context cost of 13,658 live MCP servers — most are cheap, a few eat your whole window", "platform": "devto", "value": 5.0, "timestamp": "2026-11-28T07:09:59Z"}
+{"keyword": "I Opened My Diary to Solve His Problem. He Didn't Expect What He Saw.", "platform": "devto", "value": 50.0, "timestamp": "2026-11-28T05:28:31Z"}
+{"keyword": "What If Every AI Model Was a Pokémon? I Built It.", "platform": "devto", "value": 28.0, "timestamp": "2026-11-28T10:30:51Z"}
+{"keyword": "30 minutes, they said 😅", "platform": "devto", "value": 39.0, "timestamp": "2026-11-28T08:27:17Z"}
+{"keyword": "One Developer, Five Roles", "platform": "devto", "value": 40.0, "timestamp": "2026-11-28T07:56:39Z"}
+{"keyword": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.", "platform": "devto", "value": 16.0, "timestamp": "2026-11-28T19:08:58Z"}
+{"keyword": "Per My Last Email.", "platform": "devto", "value": 13.0, "timestamp": "2026-11-28T05:16:00Z"}
+{"keyword": "I put a ghost on Kiro's Approve button", "platform": "devto", "value": 8.0, "timestamp": "2026-11-28T14:41:02Z"}
+{"keyword": "Can AI agents maintain our software architecture documentation?", "platform": "devto", "value": 1.0, "timestamp": "2026-11-28T19:36:20Z"}
+{"keyword": "I'm an AI engineer in Egypt. Here's what I've actually built.", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T22:39:04Z"}
+{"keyword": "Build a Portfolio That Opens Doors and Launch It as a Website with AI.", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T15:11:06Z"}
+{"keyword": "I killed a SQLite writer mid-commit to see what would survive", "platform": "devto", "value": 1.0, "timestamp": "2026-11-28T11:00:00Z"}
+{"keyword": "Day 94: A State File Is Not the Cloud and an Empty String That Deleted Something", "platform": "devto", "value": 19.0, "timestamp": "2026-11-28T09:00:00Z"}
+{"keyword": "Point Claude Code at a Local Model With Ollama, in Its Own Worktree, With No API Bill", "platform": "devto", "value": 4.0, "timestamp": "2026-11-28T13:08:40Z"}
+{"keyword": "One Shell Command Kept Calling Itself Until My PC Froze: Stopping Known Mistakes with Claude Code Ho", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T05:39:11Z"}
+{"keyword": "Give me 5 minutes per test and I'll show you if it can fail", "platform": "devto", "value": 3.0, "timestamp": "2026-11-28T07:00:00Z"}
+{"keyword": "My AI agent said it was done. My Mac's fans disagreed.", "platform": "devto", "value": 1.0, "timestamp": "2026-11-28T07:24:24Z"}
+{"keyword": "C# 15 Unpacked: Closed Hierarchies, the Members-Only Club for Your Classes", "platform": "devto", "value": 19.0, "timestamp": "2026-11-28T11:07:13Z"}
+{"keyword": "Reading Apple Silicon temperatures, watts and clocks without sudo", "platform": "devto", "value": 0.0, "timestamp": "2026-11-29T01:17:05Z"}
+{"keyword": "A Million Rows and Live Excel Formulas, Inside Your Own App", "platform": "devto", "value": 6.0, "timestamp": "2026-11-28T14:17:51Z"}
+{"keyword": "Native WebMCP or a Polyfill? Build a Comparison You Can Trust", "platform": "devto", "value": 8.0, "timestamp": "2026-11-28T15:09:00Z"}
+{"keyword": "Your MCP tool is an API for an unreliable caller", "platform": "devto", "value": 4.0, "timestamp": "2026-11-28T16:47:07Z"}
+{"keyword": "Knuth's moratorium on error reports: what his page says, why repeats cost time, and what curl and th", "platform": "devto", "value": 1.0, "timestamp": "2026-11-28T20:00:00Z"}
+{"keyword": "Back to Programming: One Year, Three Continents, and a Little Rust", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T21:21:48Z"}
+{"keyword": "Building An AI Chat Interface In Public: Live Travel & Maps, a 3D Chemistry Lab, Async Media, and Ho", "platform": "devto", "value": 9.0, "timestamp": "2026-11-28T13:28:20Z"}
+{"keyword": "Your Agent Said “Done.” The Contract Wasn’t Searchable Yet.", "platform": "devto", "value": 13.0, "timestamp": "2026-11-28T18:23:25Z"}
+{"keyword": "Oompa Loompas, Hawkeye, and the Hulk: How I Route Three LLMs to Crush Token Costs", "platform": "devto", "value": 5.0, "timestamp": "2026-11-29T00:25:36Z"}
+{"keyword": "A walker, a horse, a car and a flying ray: movement in a WebGL2 engine where everything is code", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T08:03:32Z"}
+{"keyword": "I gave Claude Code a poisoned setup guide. What stopped it, and what would not have", "platform": "devto", "value": 7.0, "timestamp": "2026-11-28T15:43:54Z"}
+{"keyword": "Meet Homo promptus", "platform": "devto", "value": 13.0, "timestamp": "2026-11-28T11:20:52Z"}
+{"keyword": "I measured the context cost of 13,658 live MCP servers — most are cheap, a few eat your whole window", "platform": "devto", "value": 5.0, "timestamp": "2026-11-28T07:09:59Z"}
+{"keyword": "I Opened My Diary to Solve His Problem. He Didn't Expect What He Saw.", "platform": "devto", "value": 50.0, "timestamp": "2026-11-28T05:28:31Z"}
+{"keyword": "What If Every AI Model Was a Pokémon? I Built It.", "platform": "devto", "value": 28.0, "timestamp": "2026-11-28T10:30:51Z"}
+{"keyword": "30 minutes, they said 😅", "platform": "devto", "value": 39.0, "timestamp": "2026-11-28T08:27:17Z"}
+{"keyword": "One Developer, Five Roles", "platform": "devto", "value": 40.0, "timestamp": "2026-11-28T07:56:39Z"}
+{"keyword": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.", "platform": "devto", "value": 16.0, "timestamp": "2026-11-28T19:08:58Z"}
+{"keyword": "Per My Last Email.", "platform": "devto", "value": 13.0, "timestamp": "2026-11-28T05:16:00Z"}
+{"keyword": "I put a ghost on Kiro's Approve button", "platform": "devto", "value": 8.0, "timestamp": "2026-11-28T14:41:02Z"}
+{"keyword": "Can AI agents maintain our software architecture documentation?", "platform": "devto", "value": 1.0, "timestamp": "2026-11-28T19:36:20Z"}
+{"keyword": "I'm an AI engineer in Egypt. Here's what I've actually built.", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T22:39:04Z"}
+{"keyword": "Build a Portfolio That Opens Doors and Launch It as a Website with AI.", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T15:11:06Z"}
+{"keyword": "I killed a SQLite writer mid-commit to see what would survive", "platform": "devto", "value": 1.0, "timestamp": "2026-11-28T11:00:00Z"}
+{"keyword": "Day 94: A State File Is Not the Cloud and an Empty String That Deleted Something", "platform": "devto", "value": 19.0, "timestamp": "2026-11-28T09:00:00Z"}
+{"keyword": "Point Claude Code at a Local Model With Ollama, in Its Own Worktree, With No API Bill", "platform": "devto", "value": 4.0, "timestamp": "2026-11-28T13:08:40Z"}
+{"keyword": "One Shell Command Kept Calling Itself Until My PC Froze: Stopping Known Mistakes with Claude Code Ho", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T05:39:11Z"}
+{"keyword": "Give me 5 minutes per test and I'll show you if it can fail", "platform": "devto", "value": 3.0, "timestamp": "2026-11-28T07:00:00Z"}
+{"keyword": "My AI agent said it was done. My Mac's fans disagreed.", "platform": "devto", "value": 1.0, "timestamp": "2026-11-28T07:24:24Z"}
+{"keyword": "C# 15 Unpacked: Closed Hierarchies, the Members-Only Club for Your Classes", "platform": "devto", "value": 19.0, "timestamp": "2026-11-28T11:07:13Z"}
+{"keyword": "Reading Apple Silicon temperatures, watts and clocks without sudo", "platform": "devto", "value": 0.0, "timestamp": "2026-11-29T01:17:05Z"}
+{"keyword": "A Million Rows and Live Excel Formulas, Inside Your Own App", "platform": "devto", "value": 6.0, "timestamp": "2026-11-28T14:17:51Z"}
+{"keyword": "Native WebMCP or a Polyfill? Build a Comparison You Can Trust", "platform": "devto", "value": 8.0, "timestamp": "2026-11-28T15:09:00Z"}
+{"keyword": "Your MCP tool is an API for an unreliable caller", "platform": "devto", "value": 4.0, "timestamp": "2026-11-28T16:47:07Z"}
+{"keyword": "Knuth's moratorium on error reports: what his page says, why repeats cost time, and what curl and th", "platform": "devto", "value": 1.0, "timestamp": "2026-11-28T20:00:00Z"}
+{"keyword": "Back to Programming: One Year, Three Continents, and a Little Rust", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T21:21:48Z"}
+{"keyword": "Building An AI Chat Interface In Public: Live Travel & Maps, a 3D Chemistry Lab, Async Media, and Ho", "platform": "devto", "value": 9.0, "timestamp": "2026-11-28T13:28:20Z"}
+{"keyword": "Your Agent Said “Done.” The Contract Wasn’t Searchable Yet.", "platform": "devto", "value": 13.0, "timestamp": "2026-11-28T18:23:25Z"}
+{"keyword": "Oompa Loompas, Hawkeye, and the Hulk: How I Route Three LLMs to Crush Token Costs", "platform": "devto", "value": 5.0, "timestamp": "2026-11-29T00:25:36Z"}
+{"keyword": "A walker, a horse, a car and a flying ray: movement in a WebGL2 engine where everything is code", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T08:03:32Z"}
+{"keyword": "I gave Claude Code a poisoned setup guide. What stopped it, and what would not have", "platform": "devto", "value": 7.0, "timestamp": "2026-11-28T15:43:54Z"}
+{"keyword": "Meet Homo promptus", "platform": "devto", "value": 13.0, "timestamp": "2026-11-28T11:20:52Z"}
+{"keyword": "I measured the context cost of 13,658 live MCP servers — most are cheap, a few eat your whole window", "platform": "devto", "value": 5.0, "timestamp": "2026-11-28T07:09:59Z"}
+{"keyword": "I Opened My Diary to Solve His Problem. He Didn't Expect What He Saw.", "platform": "devto", "value": 50.0, "timestamp": "2026-11-28T05:28:31Z"}
+{"keyword": "What If Every AI Model Was a Pokémon? I Built It.", "platform": "devto", "value": 28.0, "timestamp": "2026-11-28T10:30:51Z"}
+{"keyword": "30 minutes, they said 😅", "platform": "devto", "value": 39.0, "timestamp": "2026-11-28T08:27:17Z"}
+{"keyword": "One Developer, Five Roles", "platform": "devto", "value": 40.0, "timestamp": "2026-11-28T07:56:39Z"}
+{"keyword": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.", "platform": "devto", "value": 16.0, "timestamp": "2026-11-28T19:08:58Z"}
+{"keyword": "Per My Last Email.", "platform": "devto", "value": 13.0, "timestamp": "2026-11-28T05:16:00Z"}
+{"keyword": "I put a ghost on Kiro's Approve button", "platform": "devto", "value": 8.0, "timestamp": "2026-11-28T14:41:02Z"}
+{"keyword": "Can AI agents maintain our software architecture documentation?", "platform": "devto", "value": 1.0, "timestamp": "2026-11-28T19:36:20Z"}
+{"keyword": "I'm an AI engineer in Egypt. Here's what I've actually built.", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T22:39:04Z"}
+{"keyword": "Build a Portfolio That Opens Doors and Launch It as a Website with AI.", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T15:11:06Z"}
+{"keyword": "I killed a SQLite writer mid-commit to see what would survive", "platform": "devto", "value": 1.0, "timestamp": "2026-11-28T11:00:00Z"}
+{"keyword": "Day 94: A State File Is Not the Cloud and an Empty String That Deleted Something", "platform": "devto", "value": 19.0, "timestamp": "2026-11-28T09:00:00Z"}
+{"keyword": "Point Claude Code at a Local Model With Ollama, in Its Own Worktree, With No API Bill", "platform": "devto", "value": 4.0, "timestamp": "2026-11-28T13:08:40Z"}
+{"keyword": "One Shell Command Kept Calling Itself Until My PC Froze: Stopping Known Mistakes with Claude Code Ho", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T05:39:11Z"}
+{"keyword": "Give me 5 minutes per test and I'll show you if it can fail", "platform": "devto", "value": 3.0, "timestamp": "2026-11-28T07:00:00Z"}
+{"keyword": "My AI agent said it was done. My Mac's fans disagreed.", "platform": "devto", "value": 1.0, "timestamp": "2026-11-28T07:24:24Z"}
+{"keyword": "C# 15 Unpacked: Closed Hierarchies, the Members-Only Club for Your Classes", "platform": "devto", "value": 19.0, "timestamp": "2026-11-28T11:07:13Z"}
+{"keyword": "Reading Apple Silicon temperatures, watts and clocks without sudo", "platform": "devto", "value": 0.0, "timestamp": "2026-11-29T01:17:05Z"}
+{"keyword": "A Million Rows and Live Excel Formulas, Inside Your Own App", "platform": "devto", "value": 6.0, "timestamp": "2026-11-28T14:17:51Z"}
+{"keyword": "Native WebMCP or a Polyfill? Build a Comparison You Can Trust", "platform": "devto", "value": 8.0, "timestamp": "2026-11-28T15:09:00Z"}
+{"keyword": "Your MCP tool is an API for an unreliable caller", "platform": "devto", "value": 4.0, "timestamp": "2026-11-28T16:47:07Z"}
+{"keyword": "Knuth's moratorium on error reports: what his page says, why repeats cost time, and what curl and th", "platform": "devto", "value": 1.0, "timestamp": "2026-11-28T20:00:00Z"}
+{"keyword": "Back to Programming: One Year, Three Continents, and a Little Rust", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T21:21:48Z"}
+{"keyword": "Building An AI Chat Interface In Public: Live Travel & Maps, a 3D Chemistry Lab, Async Media, and Ho", "platform": "devto", "value": 9.0, "timestamp": "2026-11-28T13:28:20Z"}
+{"keyword": "Your Agent Said “Done.” The Contract Wasn’t Searchable Yet.", "platform": "devto", "value": 13.0, "timestamp": "2026-11-28T18:23:25Z"}
+{"keyword": "Oompa Loompas, Hawkeye, and the Hulk: How I Route Three LLMs to Crush Token Costs", "platform": "devto", "value": 5.0, "timestamp": "2026-11-29T00:25:36Z"}
+{"keyword": "A walker, a horse, a car and a flying ray: movement in a WebGL2 engine where everything is code", "platform": "devto", "value": 2.0, "timestamp": "2026-11-28T08:03:32Z"}
+{"keyword": "I gave Claude Code a poisoned setup guide. What stopped it, and what would not have", "platform": "devto", "value": 7.0, "timestamp": "2026-11-28T15:43:54Z"}
+{"keyword": "Meet Homo promptus", "platform": "devto", "value": 13.0, "timestamp": "2026-11-28T11:20:52Z"}
+{"keyword": "I measured the context cost of 13,658 live MCP servers — most are cheap, a few eat your whole window", "platform": "devto", "value": 5.0, "timestamp": "2026-11-28T07:09:59Z"}
