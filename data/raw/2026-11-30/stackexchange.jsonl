@@ -28,3 +28,63 @@
 {"keyword": "Gas Molecular Dynamics Particle Annihilation Despite 1fs and 0.5fs Timesteps", "platform": "stackexchange", "value": 1.0, "timestamp": "1795893974"}
 {"keyword": "Apache can&#39;t follow symlink it has access to", "platform": "stackexchange", "value": -9.0, "timestamp": "1795904663"}
 {"keyword": "C++ error: no matching function for call to ‘construct_at", "platform": "stackexchange", "value": -8.0, "timestamp": "1795890864"}
+{"keyword": "An error pops up that examGrade doesn&#39;t return a value what am I missing?", "platform": "stackexchange", "value": -3.0, "timestamp": "1796002354"}
+{"keyword": "(Ubuntu) Is there a way to send video/image data through connect cable (HDMI) to a monitor using the", "platform": "stackexchange", "value": -3.0, "timestamp": "1795997928"}
+{"keyword": "How can I test a requires concept clause?", "platform": "stackexchange", "value": 0.0, "timestamp": "1795990027"}
+{"keyword": "Forecast option not showing", "platform": "stackexchange", "value": 0.0, "timestamp": "1795997910"}
+{"keyword": "PTV Vissim COM: Vehicle disappears from GetParked() after assigning a path to an Abstract Parking Lo", "platform": "stackexchange", "value": -3.0, "timestamp": "1795981927"}
+{"keyword": "How does newBufferWithBytesNoCopy work on machines with discrete GPUs?", "platform": "stackexchange", "value": 1.0, "timestamp": "1795988604"}
+{"keyword": "How to optimize memory usage when reading and merging large CSV files in Pandas on macOS (16GB RAM)?", "platform": "stackexchange", "value": 2.0, "timestamp": "1795967646"}
+{"keyword": "ImGui - detecting whether the user moved a GUI?", "platform": "stackexchange", "value": -2.0, "timestamp": "1795978298"}
+{"keyword": "How to debug an Eclipse installation crashing right at startup?", "platform": "stackexchange", "value": 1.0, "timestamp": "1795960151"}
+{"keyword": "unknown encoding: idna in socket.py", "platform": "stackexchange", "value": -5.0, "timestamp": "1795960064"}
+{"keyword": "autoconf 2.73, gcc c++23 and a virtual machine", "platform": "stackexchange", "value": -2.0, "timestamp": "1795970783"}
+{"keyword": "ld.so inconsistency when library is named libc.so.6", "platform": "stackexchange", "value": 2.0, "timestamp": "1795956473"}
+{"keyword": "Firestore Standard Listen returns FAILED_PRECONDITION when realtimeUpdatesMode is DISABLED", "platform": "stackexchange", "value": -1.0, "timestamp": "1795969791"}
+{"keyword": "PowerShell function not able to modify variable when defined in a scriptblock", "platform": "stackexchange", "value": 1.0, "timestamp": "1795959409"}
+{"keyword": "Why does the ST_MakeLine() function produce an unexpected result when constructing sparse hexagonal", "platform": "stackexchange", "value": 2.0, "timestamp": "1795961577"}
+{"keyword": "Why does PyO3 spawn copies of itself when using Huggingface&#39;s `transformers` package?", "platform": "stackexchange", "value": 2.0, "timestamp": "1795962288"}
+{"keyword": "Weird linking bug with GLFW (relocation R_X86_64_PC32 against symbol `_glfw&#39; can not be used whe", "platform": "stackexchange", "value": -1.0, "timestamp": "1795946452"}
+{"keyword": "Error about wheel while installing Pygame on Python 3.15", "platform": "stackexchange", "value": 3.0, "timestamp": "1795916545"}
+{"keyword": "Is it undefined behavior if const member function changes *this through its argument?", "platform": "stackexchange", "value": 8.0, "timestamp": "1795774106"}
+{"keyword": "Looking for a Fabric mod or bot that can automatically build Litematica schematics in Survival multi", "platform": "stackexchange", "value": -6.0, "timestamp": "1795950773"}
+{"keyword": "Why can I not git-ignore &quot;androidTestResultsUserPreferences.xml&quot;?", "platform": "stackexchange", "value": -6.0, "timestamp": "1795899416"}
+{"keyword": "Is it possible to get a pointer to the current function using a macro in C?", "platform": "stackexchange", "value": 7.0, "timestamp": "1795809846"}
+{"keyword": "Java is not running in VS Code", "platform": "stackexchange", "value": -5.0, "timestamp": "1795940441"}
+{"keyword": "How to properly define the description of an add-on for Opera?", "platform": "stackexchange", "value": 2.0, "timestamp": "1795898110"}
+{"keyword": "when i download miniconda i get to an error window instead of the download", "platform": "stackexchange", "value": -5.0, "timestamp": "1795949786"}
+{"keyword": "Generic-Type Linked Lists with void Pointers and memcpy", "platform": "stackexchange", "value": 0.0, "timestamp": "1795865247"}
+{"keyword": "Android 12 - location permission", "platform": "stackexchange", "value": 0.0, "timestamp": "1795883432"}
+{"keyword": "how to find record-breaking max temperatures with numpy masking", "platform": "stackexchange", "value": 3.0, "timestamp": "1795920304"}
+{"keyword": "Why does the LazyConstant implementation intern the exception class name?", "platform": "stackexchange", "value": 7.0, "timestamp": "1795816830"}
+{"keyword": "Understanding ESP32S3 progmem", "platform": "stackexchange", "value": -4.0, "timestamp": "1795880551"}
+{"keyword": "An error pops up that examGrade doesn&#39;t return a value what am I missing?", "platform": "stackexchange", "value": -3.0, "timestamp": "1796002354"}
+{"keyword": "(Ubuntu) Is there a way to send video/image data through connect cable (HDMI) to a monitor using the", "platform": "stackexchange", "value": -3.0, "timestamp": "1795997928"}
+{"keyword": "How can I test a requires concept clause?", "platform": "stackexchange", "value": 0.0, "timestamp": "1795990027"}
+{"keyword": "Forecast option not showing", "platform": "stackexchange", "value": 0.0, "timestamp": "1795997910"}
+{"keyword": "PTV Vissim COM: Vehicle disappears from GetParked() after assigning a path to an Abstract Parking Lo", "platform": "stackexchange", "value": -3.0, "timestamp": "1795981927"}
+{"keyword": "How does newBufferWithBytesNoCopy work on machines with discrete GPUs?", "platform": "stackexchange", "value": 1.0, "timestamp": "1795988604"}
+{"keyword": "How to optimize memory usage when reading and merging large CSV files in Pandas on macOS (16GB RAM)?", "platform": "stackexchange", "value": 2.0, "timestamp": "1795967646"}
+{"keyword": "ImGui - detecting whether the user moved a GUI?", "platform": "stackexchange", "value": -2.0, "timestamp": "1795978298"}
+{"keyword": "How to debug an Eclipse installation crashing right at startup?", "platform": "stackexchange", "value": 1.0, "timestamp": "1795960151"}
+{"keyword": "unknown encoding: idna in socket.py", "platform": "stackexchange", "value": -5.0, "timestamp": "1795960064"}
+{"keyword": "autoconf 2.73, gcc c++23 and a virtual machine", "platform": "stackexchange", "value": -2.0, "timestamp": "1795970783"}
+{"keyword": "ld.so inconsistency when library is named libc.so.6", "platform": "stackexchange", "value": 2.0, "timestamp": "1795956473"}
+{"keyword": "Firestore Standard Listen returns FAILED_PRECONDITION when realtimeUpdatesMode is DISABLED", "platform": "stackexchange", "value": -1.0, "timestamp": "1795969791"}
+{"keyword": "PowerShell function not able to modify variable when defined in a scriptblock", "platform": "stackexchange", "value": 1.0, "timestamp": "1795959409"}
+{"keyword": "Why does the ST_MakeLine() function produce an unexpected result when constructing sparse hexagonal", "platform": "stackexchange", "value": 2.0, "timestamp": "1795961577"}
+{"keyword": "Why does PyO3 spawn copies of itself when using Huggingface&#39;s `transformers` package?", "platform": "stackexchange", "value": 2.0, "timestamp": "1795962288"}
+{"keyword": "Weird linking bug with GLFW (relocation R_X86_64_PC32 against symbol `_glfw&#39; can not be used whe", "platform": "stackexchange", "value": -1.0, "timestamp": "1795946452"}
+{"keyword": "Error about wheel while installing Pygame on Python 3.15", "platform": "stackexchange", "value": 3.0, "timestamp": "1795916545"}
+{"keyword": "Is it undefined behavior if const member function changes *this through its argument?", "platform": "stackexchange", "value": 8.0, "timestamp": "1795774106"}
+{"keyword": "Looking for a Fabric mod or bot that can automatically build Litematica schematics in Survival multi", "platform": "stackexchange", "value": -6.0, "timestamp": "1795950773"}
+{"keyword": "Why can I not git-ignore &quot;androidTestResultsUserPreferences.xml&quot;?", "platform": "stackexchange", "value": -6.0, "timestamp": "1795899416"}
+{"keyword": "Is it possible to get a pointer to the current function using a macro in C?", "platform": "stackexchange", "value": 7.0, "timestamp": "1795809846"}
+{"keyword": "Java is not running in VS Code", "platform": "stackexchange", "value": -5.0, "timestamp": "1795940441"}
+{"keyword": "How to properly define the description of an add-on for Opera?", "platform": "stackexchange", "value": 2.0, "timestamp": "1795898110"}
+{"keyword": "when i download miniconda i get to an error window instead of the download", "platform": "stackexchange", "value": -5.0, "timestamp": "1795949786"}
+{"keyword": "Generic-Type Linked Lists with void Pointers and memcpy", "platform": "stackexchange", "value": 0.0, "timestamp": "1795865247"}
+{"keyword": "Android 12 - location permission", "platform": "stackexchange", "value": 0.0, "timestamp": "1795883432"}
+{"keyword": "how to find record-breaking max temperatures with numpy masking", "platform": "stackexchange", "value": 3.0, "timestamp": "1795920304"}
+{"keyword": "Why does the LazyConstant implementation intern the exception class name?", "platform": "stackexchange", "value": 7.0, "timestamp": "1795816830"}
+{"keyword": "Understanding ESP32S3 progmem", "platform": "stackexchange", "value": -4.0, "timestamp": "1795880551"}

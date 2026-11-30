@@ -6,19 +6,39 @@
   "matched_count": 200,
   "top_entities": [
     {
-      "name": "Electric vehicle",
+      "name": "World Wide Web",
+      "count": 5
+    },
+    {
+      "name": "Python (programming language)",
+      "count": 5
+    },
+    {
+      "name": "K-pop",
+      "count": 5
+    },
+    {
+      "name": "Artificial intelligence",
       "count": 4
     },
     {
-      "name": "OpenAI",
+      "name": "Machine learning",
       "count": 4
     },
     {
-      "name": "Seoul",
+      "name": "Samsung",
+      "count": 4
+    },
+    {
+      "name": "Netflix",
       "count": 4
     },
     {
       "name": "Bitcoin",
+      "count": 4
+    },
+    {
+      "name": "Seoul",
       "count": 4
     },
     {
@@ -30,40 +50,20 @@
       "count": 4
     },
     {
-      "name": "Python (programming language)",
-      "count": 4
-    },
-    {
-      "name": "Artificial intelligence",
-      "count": 4
-    },
-    {
-      "name": "Machine learning",
-      "count": 4
-    },
-    {
-      "name": "E-commerce",
+      "name": "Electric vehicle",
       "count": 4
     },
     {
       "name": "YouTube",
-      "count": 4
+      "count": 3
     },
     {
-      "name": "K-pop",
-      "count": 4
+      "name": "OpenAI",
+      "count": 3
     },
     {
-      "name": "World Wide Web",
-      "count": 4
-    },
-    {
-      "name": "Samsung",
-      "count": 4
-    },
-    {
-      "name": "Netflix",
-      "count": 4
+      "name": "E-commerce",
+      "count": 3
     },
     {
       "name": "바르셀로나",
@@ -78,11 +78,11 @@
       "count": 2
     },
     {
-      "name": "라리가",
+      "name": "세종 중학교",
       "count": 1
     },
     {
-      "name": "아스날",
+      "name": "수소 자동차",
       "count": 1
     }
   ],
@@ -91,5 +91,5 @@
     "google": 30,
     "wikipedia": 60
   },
-  "generated_at": "2026-11-29T18:29:51.980785+00:00"
+  "generated_at": "2026-11-30T03:09:08.562919+00:00"
 }
