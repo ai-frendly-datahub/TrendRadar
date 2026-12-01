@@ -1,10 +1,53 @@
 {
   "date": "2026-12-01",
   "category": "trend",
-  "article_count": 0,
-  "source_count": 0,
-  "matched_count": 0,
-  "top_entities": [],
-  "sources": {},
-  "generated_at": "2026-11-30T23:06:05.329489+00:00"
+  "article_count": 10,
+  "source_count": 1,
+  "matched_count": 10,
+  "top_entities": [
+    {
+      "name": "포항 대 상하이 하이강",
+      "count": 1
+    },
+    {
+      "name": "피의 게임",
+      "count": 1
+    },
+    {
+      "name": "mc 캉캉",
+      "count": 1
+    },
+    {
+      "name": "중국 무비자",
+      "count": 1
+    },
+    {
+      "name": "ตรวจหวย",
+      "count": 1
+    },
+    {
+      "name": "사보타주",
+      "count": 1
+    },
+    {
+      "name": "디나미스원",
+      "count": 1
+    },
+    {
+      "name": "bangladesh vs south africa",
+      "count": 1
+    },
+    {
+      "name": "기소",
+      "count": 1
+    },
+    {
+      "name": "첫 출근",
+      "count": 1
+    }
+  ],
+  "sources": {
+    "google_trending": 10
+  },
+  "generated_at": "2026-12-01T10:24:21.816657+00:00"
 }

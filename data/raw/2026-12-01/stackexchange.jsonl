@@ -28,3 +28,63 @@
 {"keyword": "Update to screenshot for iOS26+ Objective C", "platform": "stackexchange", "value": -7.0, "timestamp": "1796041196"}
 {"keyword": "How to use Docker BuildKit cache mounts with a non-root USER without hardcoding UIDs or breaking lay", "platform": "stackexchange", "value": 0.0, "timestamp": "1796022387"}
 {"keyword": "How can I exclude my own organisation from a GitHub notifications filter?", "platform": "stackexchange", "value": 2.0, "timestamp": "1796038788"}
+{"keyword": "Mercurial extensions missing", "platform": "stackexchange", "value": 2.0, "timestamp": "1796113484"}
+{"keyword": "Open csv file with VBA macro", "platform": "stackexchange", "value": 1.0, "timestamp": "1796112947"}
+{"keyword": "Complexity of an algorithm to find the number of stretches in an array", "platform": "stackexchange", "value": 0.0, "timestamp": "1796111734"}
+{"keyword": "Tkinter sends mouse events to widget when expanding it with double-click on the titlebar on Windows", "platform": "stackexchange", "value": 2.0, "timestamp": "1796105911"}
+{"keyword": "How can I integrate an AI agent with a social media publishing platform using MCP and REST APIs?", "platform": "stackexchange", "value": -6.0, "timestamp": "1796110902"}
+{"keyword": "trying to install curl -LsSf https://astral.sh/uv/install.sh, but getting download_binary_a", "platform": "stackexchange", "value": -4.0, "timestamp": "1796110143"}
+{"keyword": "How to safely filter a list of dictionaries with missing keys without raising a KeyError?", "platform": "stackexchange", "value": -3.0, "timestamp": "1796108110"}
+{"keyword": "Confirm dialog box with Playwright", "platform": "stackexchange", "value": -3.0, "timestamp": "1796105512"}
+{"keyword": "Where does a pointer to array of 3 ints point and what happens when it&#39;s incremented?", "platform": "stackexchange", "value": 6.0, "timestamp": "1796054861"}
+{"keyword": "Why does a LEFT JOIN return duplicate employee records in PostgreSQL?", "platform": "stackexchange", "value": -4.0, "timestamp": "1796101878"}
+{"keyword": "How can I match each trade to the latest quote at or before its timestamp for the same stock?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796093209"}
+{"keyword": "How can I prevent a Next.js service worker from caching authentication redirect responses?", "platform": "stackexchange", "value": -1.0, "timestamp": "1796102579"}
+{"keyword": "how to display smartTable and smartFilterBar in sap fiori", "platform": "stackexchange", "value": -1.0, "timestamp": "1796103341"}
+{"keyword": "How to install windows local account into Parallel with MacBook", "platform": "stackexchange", "value": -3.0, "timestamp": "1796104292"}
+{"keyword": "How to create a tile in catalog and Group to display on Fiori Launchpad", "platform": "stackexchange", "value": -1.0, "timestamp": "1796104613"}
+{"keyword": "Carousel not working Bootstrap 6 with Angular 22", "platform": "stackexchange", "value": 0.0, "timestamp": "1796094048"}
+{"keyword": "Creating Linear Search Functions and also wondering if I am just a newbie or if there is a problem w", "platform": "stackexchange", "value": 0.0, "timestamp": "1796076451"}
+{"keyword": "WSL C++ - std::fstream does not flush to file, no matter what I do", "platform": "stackexchange", "value": -4.0, "timestamp": "1796045657"}
+{"keyword": "Account disabled for Google Cloud Shell", "platform": "stackexchange", "value": -5.0, "timestamp": "1796089164"}
+{"keyword": "What&#39;s wrong with this code for pathfinding movement?", "platform": "stackexchange", "value": -1.0, "timestamp": "1796036299"}
+{"keyword": "embedded chart issue with setting the options", "platform": "stackexchange", "value": 0.0, "timestamp": "1796052285"}
+{"keyword": "Spring boot app with angular UI not serving resources when deployed in railway", "platform": "stackexchange", "value": -1.0, "timestamp": "1796072717"}
+{"keyword": "ASP.NET state service", "platform": "stackexchange", "value": -8.0, "timestamp": "1796073714"}
+{"keyword": "Electron Fiddle hangs on &quot;Installing modules with npm&quot;", "platform": "stackexchange", "value": -2.0, "timestamp": "1796067628"}
+{"keyword": "Rails Replace Value of Foreign key ID with value from that table", "platform": "stackexchange", "value": 0.0, "timestamp": "1796068878"}
+{"keyword": "In Visual Studio, how can I keep line change highlighting after closing and reopening?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796066607"}
+{"keyword": "How to use MIN() inside a COALESCE statement in SQL", "platform": "stackexchange", "value": 3.0, "timestamp": "1796037697"}
+{"keyword": "Visual Code - Maven New Project: The terminal process failed to launch: Cannot launch a terminal pro", "platform": "stackexchange", "value": 0.0, "timestamp": "1796065663"}
+{"keyword": "Webpack 5 – importing .css from external package throws missing module &quot;postcss-import&quot; er", "platform": "stackexchange", "value": 0.0, "timestamp": "1796064295"}
+{"keyword": "How can I make responsive service cards using CSS Grid?", "platform": "stackexchange", "value": -7.0, "timestamp": "1796061802"}
+{"keyword": "Mercurial extensions missing", "platform": "stackexchange", "value": 2.0, "timestamp": "1796113484"}
+{"keyword": "Open csv file with VBA macro", "platform": "stackexchange", "value": 1.0, "timestamp": "1796112947"}
+{"keyword": "Complexity of an algorithm to find the number of stretches in an array", "platform": "stackexchange", "value": 0.0, "timestamp": "1796111734"}
+{"keyword": "Tkinter sends mouse events to widget when expanding it with double-click on the titlebar on Windows", "platform": "stackexchange", "value": 2.0, "timestamp": "1796105911"}
+{"keyword": "How can I integrate an AI agent with a social media publishing platform using MCP and REST APIs?", "platform": "stackexchange", "value": -6.0, "timestamp": "1796110902"}
+{"keyword": "trying to install curl -LsSf https://astral.sh/uv/install.sh, but getting download_binary_a", "platform": "stackexchange", "value": -4.0, "timestamp": "1796110143"}
+{"keyword": "How to safely filter a list of dictionaries with missing keys without raising a KeyError?", "platform": "stackexchange", "value": -3.0, "timestamp": "1796108110"}
+{"keyword": "Confirm dialog box with Playwright", "platform": "stackexchange", "value": -3.0, "timestamp": "1796105512"}
+{"keyword": "Where does a pointer to array of 3 ints point and what happens when it&#39;s incremented?", "platform": "stackexchange", "value": 6.0, "timestamp": "1796054861"}
+{"keyword": "Why does a LEFT JOIN return duplicate employee records in PostgreSQL?", "platform": "stackexchange", "value": -4.0, "timestamp": "1796101878"}
+{"keyword": "How can I match each trade to the latest quote at or before its timestamp for the same stock?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796093209"}
+{"keyword": "How can I prevent a Next.js service worker from caching authentication redirect responses?", "platform": "stackexchange", "value": -1.0, "timestamp": "1796102579"}
+{"keyword": "how to display smartTable and smartFilterBar in sap fiori", "platform": "stackexchange", "value": -1.0, "timestamp": "1796103341"}
+{"keyword": "How to install windows local account into Parallel with MacBook", "platform": "stackexchange", "value": -3.0, "timestamp": "1796104292"}
+{"keyword": "How to create a tile in catalog and Group to display on Fiori Launchpad", "platform": "stackexchange", "value": -1.0, "timestamp": "1796104613"}
+{"keyword": "Carousel not working Bootstrap 6 with Angular 22", "platform": "stackexchange", "value": 0.0, "timestamp": "1796094048"}
+{"keyword": "Creating Linear Search Functions and also wondering if I am just a newbie or if there is a problem w", "platform": "stackexchange", "value": 0.0, "timestamp": "1796076451"}
+{"keyword": "WSL C++ - std::fstream does not flush to file, no matter what I do", "platform": "stackexchange", "value": -4.0, "timestamp": "1796045657"}
+{"keyword": "Account disabled for Google Cloud Shell", "platform": "stackexchange", "value": -5.0, "timestamp": "1796089164"}
+{"keyword": "What&#39;s wrong with this code for pathfinding movement?", "platform": "stackexchange", "value": -1.0, "timestamp": "1796036299"}
+{"keyword": "embedded chart issue with setting the options", "platform": "stackexchange", "value": 0.0, "timestamp": "1796052285"}
+{"keyword": "Spring boot app with angular UI not serving resources when deployed in railway", "platform": "stackexchange", "value": -1.0, "timestamp": "1796072717"}
+{"keyword": "ASP.NET state service", "platform": "stackexchange", "value": -8.0, "timestamp": "1796073714"}
+{"keyword": "Electron Fiddle hangs on &quot;Installing modules with npm&quot;", "platform": "stackexchange", "value": -2.0, "timestamp": "1796067628"}
+{"keyword": "Rails Replace Value of Foreign key ID with value from that table", "platform": "stackexchange", "value": 0.0, "timestamp": "1796068878"}
+{"keyword": "In Visual Studio, how can I keep line change highlighting after closing and reopening?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796066607"}
+{"keyword": "How to use MIN() inside a COALESCE statement in SQL", "platform": "stackexchange", "value": 3.0, "timestamp": "1796037697"}
+{"keyword": "Visual Code - Maven New Project: The terminal process failed to launch: Cannot launch a terminal pro", "platform": "stackexchange", "value": 0.0, "timestamp": "1796065663"}
+{"keyword": "Webpack 5 – importing .css from external package throws missing module &quot;postcss-import&quot; er", "platform": "stackexchange", "value": 0.0, "timestamp": "1796064295"}
+{"keyword": "How can I make responsive service cards using CSS Grid?", "platform": "stackexchange", "value": -7.0, "timestamp": "1796061802"}

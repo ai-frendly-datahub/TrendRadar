@@ -58,3 +58,123 @@
 {"keyword": "WebMCP in Practice - Build a WebMCP Tool with a Coding-Agent Skill", "platform": "devto", "value": 1.0, "timestamp": "2026-11-30T00:00:00Z"}
 {"keyword": "Your git diff says it is safe. Why I built Athena v1.4.0 to check the callers, verify AI edits, and", "platform": "devto", "value": 9.0, "timestamp": "2026-11-30T06:00:50Z"}
 {"keyword": "The Modular Monolith Is What You Actually Want", "platform": "devto", "value": 5.0, "timestamp": "2026-11-30T14:00:00Z"}
+{"keyword": "🗓️ Monthly Dev Report: November 2026", "platform": "devto", "value": 88.0, "timestamp": "2026-11-30T14:47:45Z"}
+{"keyword": "The Third Cup: Still Unfinished Things", "platform": "devto", "value": 97.0, "timestamp": "2026-11-30T11:16:16Z"}
+{"keyword": "Placeholder não é instrução: uma lição de UX no meu MVP", "platform": "devto", "value": 92.0, "timestamp": "2026-11-30T17:45:27Z"}
+{"keyword": "2026 Developer Advent Calendars.", "platform": "devto", "value": 22.0, "timestamp": "2026-11-30T20:29:53Z"}
+{"keyword": "What to do when users create multiple accounts to abuse your AI", "platform": "devto", "value": 21.0, "timestamp": "2026-11-30T18:12:02Z"}
+{"keyword": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?", "platform": "devto", "value": 21.0, "timestamp": "2026-11-30T15:11:00Z"}
+{"keyword": "Should you split your agent's brain from its hands?", "platform": "devto", "value": 10.0, "timestamp": "2026-11-30T13:26:12Z"}
+{"keyword": "Dev Insights and Predictions and their Relevance", "platform": "devto", "value": 15.0, "timestamp": "2026-11-30T11:19:40Z"}
+{"keyword": "What do you do when your side project stops being fun?", "platform": "devto", "value": 14.0, "timestamp": "2026-11-30T17:18:12Z"}
+{"keyword": "How a Language Made Me Cry Before I Even Started Learning It", "platform": "devto", "value": 39.0, "timestamp": "2026-11-30T12:11:12Z"}
+{"keyword": "LiteLLM Rust vs Bifrost: Which AI Gateway Can Handle Production Traffic?", "platform": "devto", "value": 36.0, "timestamp": "2026-11-30T12:25:36Z"}
+{"keyword": "ModelDex Hit 200+ Visitors — Here’s What I Shipped From Your Comments (v1.3.0)", "platform": "devto", "value": 24.0, "timestamp": "2026-11-30T10:37:38Z"}
+{"keyword": "Deploying open-weight models to vLLM-TorchTPU on GKE", "platform": "devto", "value": 12.0, "timestamp": "2026-11-30T19:10:37Z"}
+{"keyword": "What I learned from organizing my first Vue Meetup?", "platform": "devto", "value": 3.0, "timestamp": "2026-11-30T10:34:13Z"}
+{"keyword": "My nightly backup job had been green for months. I never restored it once.", "platform": "devto", "value": 8.0, "timestamp": "2026-12-01T00:14:13Z"}
+{"keyword": "The Third Cup: Where Do I Go From Here?", "platform": "devto", "value": 35.0, "timestamp": "2026-12-01T07:03:08Z"}
+{"keyword": "How I'd Hire in the Age of AI | Coffee with Debbie #2", "platform": "devto", "value": 2.0, "timestamp": "2026-11-30T21:55:56Z"}
+{"keyword": "The Modular Monolith Is What You Actually Want", "platform": "devto", "value": 7.0, "timestamp": "2026-11-30T14:00:00Z"}
+{"keyword": "I Built a Jury for Pull Requests: What Fly.io Sprites Taught Me About \"Tests Pass\"", "platform": "devto", "value": 9.0, "timestamp": "2026-11-30T15:18:37Z"}
+{"keyword": "Fieldline: Launch Your Own Field Service App, With a Scheduler That Plans the Week", "platform": "devto", "value": 0.0, "timestamp": "2026-12-01T04:11:34Z"}
+{"keyword": "Day 96: A Private Key in the State File and a 409 That Meant Something Else", "platform": "devto", "value": 22.0, "timestamp": "2026-11-30T18:00:00Z"}
+{"keyword": "Hacker Mode: Turn Your Terminal Into a Live Network War Room in 15 Minutes", "platform": "devto", "value": 3.0, "timestamp": "2026-11-30T23:34:58Z"}
+{"keyword": "The Industry Is Racing to Give Agents Autonomy. I Spent the Quarter Building Brakes.", "platform": "devto", "value": 18.0, "timestamp": "2026-11-30T16:00:00Z"}
+{"keyword": "Beyond the IDE: Installing & Running Google Cloud Data Agent Kit in the Antigravity App", "platform": "devto", "value": 6.0, "timestamp": "2026-12-01T04:33:37Z"}
+{"keyword": "Pre-Inference Guardrails & Prompt DLP: Stopping PII, Secrets & Prompt Injection Before Your LLM", "platform": "devto", "value": 3.0, "timestamp": "2026-12-01T09:42:23Z"}
+{"keyword": "TPU Agent Suite: Onboard, Profile and Tune PyTorch on Cloud TPU", "platform": "devto", "value": 6.0, "timestamp": "2026-12-01T00:30:32Z"}
+{"keyword": "TorchTPU Performance: Execution Modes, XProf and Pallas Kernels", "platform": "devto", "value": 6.0, "timestamp": "2026-12-01T00:26:15Z"}
+{"keyword": "vLLM and SGLang on TPU: Production Serving with llm-d 1.0", "platform": "devto", "value": 5.0, "timestamp": "2026-12-01T00:28:25Z"}
+{"keyword": "Connect Claude Code or Codex to a Raspberry Pi Without Sharing Your Password", "platform": "devto", "value": 4.0, "timestamp": "2026-12-01T07:41:00Z"}
+{"keyword": "Anthropic cryptography breakthrough claim: what the workshop page, git history and review group actu", "platform": "devto", "value": 2.0, "timestamp": "2026-11-30T17:30:00Z"}
+{"keyword": "🗓️ Monthly Dev Report: November 2026", "platform": "devto", "value": 88.0, "timestamp": "2026-11-30T14:47:45Z"}
+{"keyword": "The Third Cup: Still Unfinished Things", "platform": "devto", "value": 97.0, "timestamp": "2026-11-30T11:16:16Z"}
+{"keyword": "Placeholder não é instrução: uma lição de UX no meu MVP", "platform": "devto", "value": 92.0, "timestamp": "2026-11-30T17:45:27Z"}
+{"keyword": "2026 Developer Advent Calendars.", "platform": "devto", "value": 22.0, "timestamp": "2026-11-30T20:29:53Z"}
+{"keyword": "What to do when users create multiple accounts to abuse your AI", "platform": "devto", "value": 21.0, "timestamp": "2026-11-30T18:12:02Z"}
+{"keyword": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?", "platform": "devto", "value": 21.0, "timestamp": "2026-11-30T15:11:00Z"}
+{"keyword": "Should you split your agent's brain from its hands?", "platform": "devto", "value": 10.0, "timestamp": "2026-11-30T13:26:12Z"}
+{"keyword": "Dev Insights and Predictions and their Relevance", "platform": "devto", "value": 15.0, "timestamp": "2026-11-30T11:19:40Z"}
+{"keyword": "What do you do when your side project stops being fun?", "platform": "devto", "value": 14.0, "timestamp": "2026-11-30T17:18:12Z"}
+{"keyword": "How a Language Made Me Cry Before I Even Started Learning It", "platform": "devto", "value": 39.0, "timestamp": "2026-11-30T12:11:12Z"}
+{"keyword": "LiteLLM Rust vs Bifrost: Which AI Gateway Can Handle Production Traffic?", "platform": "devto", "value": 36.0, "timestamp": "2026-11-30T12:25:36Z"}
+{"keyword": "ModelDex Hit 200+ Visitors — Here’s What I Shipped From Your Comments (v1.3.0)", "platform": "devto", "value": 24.0, "timestamp": "2026-11-30T10:37:38Z"}
+{"keyword": "Deploying open-weight models to vLLM-TorchTPU on GKE", "platform": "devto", "value": 12.0, "timestamp": "2026-11-30T19:10:37Z"}
+{"keyword": "What I learned from organizing my first Vue Meetup?", "platform": "devto", "value": 3.0, "timestamp": "2026-11-30T10:34:13Z"}
+{"keyword": "My nightly backup job had been green for months. I never restored it once.", "platform": "devto", "value": 8.0, "timestamp": "2026-12-01T00:14:13Z"}
+{"keyword": "The Third Cup: Where Do I Go From Here?", "platform": "devto", "value": 35.0, "timestamp": "2026-12-01T07:03:08Z"}
+{"keyword": "How I'd Hire in the Age of AI | Coffee with Debbie #2", "platform": "devto", "value": 2.0, "timestamp": "2026-11-30T21:55:56Z"}
+{"keyword": "The Modular Monolith Is What You Actually Want", "platform": "devto", "value": 7.0, "timestamp": "2026-11-30T14:00:00Z"}
+{"keyword": "I Built a Jury for Pull Requests: What Fly.io Sprites Taught Me About \"Tests Pass\"", "platform": "devto", "value": 9.0, "timestamp": "2026-11-30T15:18:37Z"}
+{"keyword": "Fieldline: Launch Your Own Field Service App, With a Scheduler That Plans the Week", "platform": "devto", "value": 0.0, "timestamp": "2026-12-01T04:11:34Z"}
+{"keyword": "Day 96: A Private Key in the State File and a 409 That Meant Something Else", "platform": "devto", "value": 22.0, "timestamp": "2026-11-30T18:00:00Z"}
+{"keyword": "Hacker Mode: Turn Your Terminal Into a Live Network War Room in 15 Minutes", "platform": "devto", "value": 3.0, "timestamp": "2026-11-30T23:34:58Z"}
+{"keyword": "The Industry Is Racing to Give Agents Autonomy. I Spent the Quarter Building Brakes.", "platform": "devto", "value": 18.0, "timestamp": "2026-11-30T16:00:00Z"}
+{"keyword": "Beyond the IDE: Installing & Running Google Cloud Data Agent Kit in the Antigravity App", "platform": "devto", "value": 6.0, "timestamp": "2026-12-01T04:33:37Z"}
+{"keyword": "Pre-Inference Guardrails & Prompt DLP: Stopping PII, Secrets & Prompt Injection Before Your LLM", "platform": "devto", "value": 3.0, "timestamp": "2026-12-01T09:42:23Z"}
+{"keyword": "TPU Agent Suite: Onboard, Profile and Tune PyTorch on Cloud TPU", "platform": "devto", "value": 6.0, "timestamp": "2026-12-01T00:30:32Z"}
+{"keyword": "TorchTPU Performance: Execution Modes, XProf and Pallas Kernels", "platform": "devto", "value": 6.0, "timestamp": "2026-12-01T00:26:15Z"}
+{"keyword": "vLLM and SGLang on TPU: Production Serving with llm-d 1.0", "platform": "devto", "value": 5.0, "timestamp": "2026-12-01T00:28:25Z"}
+{"keyword": "Connect Claude Code or Codex to a Raspberry Pi Without Sharing Your Password", "platform": "devto", "value": 4.0, "timestamp": "2026-12-01T07:41:00Z"}
+{"keyword": "Anthropic cryptography breakthrough claim: what the workshop page, git history and review group actu", "platform": "devto", "value": 2.0, "timestamp": "2026-11-30T17:30:00Z"}
+{"keyword": "🗓️ Monthly Dev Report: November 2026", "platform": "devto", "value": 88.0, "timestamp": "2026-11-30T14:47:45Z"}
+{"keyword": "The Third Cup: Still Unfinished Things", "platform": "devto", "value": 97.0, "timestamp": "2026-11-30T11:16:16Z"}
+{"keyword": "Placeholder não é instrução: uma lição de UX no meu MVP", "platform": "devto", "value": 92.0, "timestamp": "2026-11-30T17:45:27Z"}
+{"keyword": "2026 Developer Advent Calendars.", "platform": "devto", "value": 22.0, "timestamp": "2026-11-30T20:29:53Z"}
+{"keyword": "What to do when users create multiple accounts to abuse your AI", "platform": "devto", "value": 21.0, "timestamp": "2026-11-30T18:12:02Z"}
+{"keyword": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?", "platform": "devto", "value": 21.0, "timestamp": "2026-11-30T15:11:00Z"}
+{"keyword": "Should you split your agent's brain from its hands?", "platform": "devto", "value": 10.0, "timestamp": "2026-11-30T13:26:12Z"}
+{"keyword": "Dev Insights and Predictions and their Relevance", "platform": "devto", "value": 15.0, "timestamp": "2026-11-30T11:19:40Z"}
+{"keyword": "What do you do when your side project stops being fun?", "platform": "devto", "value": 14.0, "timestamp": "2026-11-30T17:18:12Z"}
+{"keyword": "How a Language Made Me Cry Before I Even Started Learning It", "platform": "devto", "value": 39.0, "timestamp": "2026-11-30T12:11:12Z"}
+{"keyword": "LiteLLM Rust vs Bifrost: Which AI Gateway Can Handle Production Traffic?", "platform": "devto", "value": 36.0, "timestamp": "2026-11-30T12:25:36Z"}
+{"keyword": "ModelDex Hit 200+ Visitors — Here’s What I Shipped From Your Comments (v1.3.0)", "platform": "devto", "value": 24.0, "timestamp": "2026-11-30T10:37:38Z"}
+{"keyword": "Deploying open-weight models to vLLM-TorchTPU on GKE", "platform": "devto", "value": 12.0, "timestamp": "2026-11-30T19:10:37Z"}
+{"keyword": "What I learned from organizing my first Vue Meetup?", "platform": "devto", "value": 3.0, "timestamp": "2026-11-30T10:34:13Z"}
+{"keyword": "My nightly backup job had been green for months. I never restored it once.", "platform": "devto", "value": 8.0, "timestamp": "2026-12-01T00:14:13Z"}
+{"keyword": "The Third Cup: Where Do I Go From Here?", "platform": "devto", "value": 35.0, "timestamp": "2026-12-01T07:03:08Z"}
+{"keyword": "How I'd Hire in the Age of AI | Coffee with Debbie #2", "platform": "devto", "value": 2.0, "timestamp": "2026-11-30T21:55:56Z"}
+{"keyword": "The Modular Monolith Is What You Actually Want", "platform": "devto", "value": 7.0, "timestamp": "2026-11-30T14:00:00Z"}
+{"keyword": "I Built a Jury for Pull Requests: What Fly.io Sprites Taught Me About \"Tests Pass\"", "platform": "devto", "value": 9.0, "timestamp": "2026-11-30T15:18:37Z"}
+{"keyword": "Fieldline: Launch Your Own Field Service App, With a Scheduler That Plans the Week", "platform": "devto", "value": 0.0, "timestamp": "2026-12-01T04:11:34Z"}
+{"keyword": "Day 96: A Private Key in the State File and a 409 That Meant Something Else", "platform": "devto", "value": 22.0, "timestamp": "2026-11-30T18:00:00Z"}
+{"keyword": "Hacker Mode: Turn Your Terminal Into a Live Network War Room in 15 Minutes", "platform": "devto", "value": 3.0, "timestamp": "2026-11-30T23:34:58Z"}
+{"keyword": "The Industry Is Racing to Give Agents Autonomy. I Spent the Quarter Building Brakes.", "platform": "devto", "value": 18.0, "timestamp": "2026-11-30T16:00:00Z"}
+{"keyword": "Beyond the IDE: Installing & Running Google Cloud Data Agent Kit in the Antigravity App", "platform": "devto", "value": 6.0, "timestamp": "2026-12-01T04:33:37Z"}
+{"keyword": "Pre-Inference Guardrails & Prompt DLP: Stopping PII, Secrets & Prompt Injection Before Your LLM", "platform": "devto", "value": 3.0, "timestamp": "2026-12-01T09:42:23Z"}
+{"keyword": "TPU Agent Suite: Onboard, Profile and Tune PyTorch on Cloud TPU", "platform": "devto", "value": 6.0, "timestamp": "2026-12-01T00:30:32Z"}
+{"keyword": "TorchTPU Performance: Execution Modes, XProf and Pallas Kernels", "platform": "devto", "value": 6.0, "timestamp": "2026-12-01T00:26:15Z"}
+{"keyword": "vLLM and SGLang on TPU: Production Serving with llm-d 1.0", "platform": "devto", "value": 5.0, "timestamp": "2026-12-01T00:28:25Z"}
+{"keyword": "Connect Claude Code or Codex to a Raspberry Pi Without Sharing Your Password", "platform": "devto", "value": 4.0, "timestamp": "2026-12-01T07:41:00Z"}
+{"keyword": "Anthropic cryptography breakthrough claim: what the workshop page, git history and review group actu", "platform": "devto", "value": 2.0, "timestamp": "2026-11-30T17:30:00Z"}
+{"keyword": "🗓️ Monthly Dev Report: November 2026", "platform": "devto", "value": 88.0, "timestamp": "2026-11-30T14:47:45Z"}
+{"keyword": "The Third Cup: Still Unfinished Things", "platform": "devto", "value": 97.0, "timestamp": "2026-11-30T11:16:16Z"}
+{"keyword": "Placeholder não é instrução: uma lição de UX no meu MVP", "platform": "devto", "value": 92.0, "timestamp": "2026-11-30T17:45:27Z"}
+{"keyword": "2026 Developer Advent Calendars.", "platform": "devto", "value": 22.0, "timestamp": "2026-11-30T20:29:53Z"}
+{"keyword": "What to do when users create multiple accounts to abuse your AI", "platform": "devto", "value": 21.0, "timestamp": "2026-11-30T18:12:02Z"}
+{"keyword": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?", "platform": "devto", "value": 21.0, "timestamp": "2026-11-30T15:11:00Z"}
+{"keyword": "Should you split your agent's brain from its hands?", "platform": "devto", "value": 10.0, "timestamp": "2026-11-30T13:26:12Z"}
+{"keyword": "Dev Insights and Predictions and their Relevance", "platform": "devto", "value": 15.0, "timestamp": "2026-11-30T11:19:40Z"}
+{"keyword": "What do you do when your side project stops being fun?", "platform": "devto", "value": 14.0, "timestamp": "2026-11-30T17:18:12Z"}
+{"keyword": "How a Language Made Me Cry Before I Even Started Learning It", "platform": "devto", "value": 39.0, "timestamp": "2026-11-30T12:11:12Z"}
+{"keyword": "LiteLLM Rust vs Bifrost: Which AI Gateway Can Handle Production Traffic?", "platform": "devto", "value": 36.0, "timestamp": "2026-11-30T12:25:36Z"}
+{"keyword": "ModelDex Hit 200+ Visitors — Here’s What I Shipped From Your Comments (v1.3.0)", "platform": "devto", "value": 24.0, "timestamp": "2026-11-30T10:37:38Z"}
+{"keyword": "Deploying open-weight models to vLLM-TorchTPU on GKE", "platform": "devto", "value": 12.0, "timestamp": "2026-11-30T19:10:37Z"}
+{"keyword": "What I learned from organizing my first Vue Meetup?", "platform": "devto", "value": 3.0, "timestamp": "2026-11-30T10:34:13Z"}
+{"keyword": "My nightly backup job had been green for months. I never restored it once.", "platform": "devto", "value": 8.0, "timestamp": "2026-12-01T00:14:13Z"}
+{"keyword": "The Third Cup: Where Do I Go From Here?", "platform": "devto", "value": 35.0, "timestamp": "2026-12-01T07:03:08Z"}
+{"keyword": "How I'd Hire in the Age of AI | Coffee with Debbie #2", "platform": "devto", "value": 2.0, "timestamp": "2026-11-30T21:55:56Z"}
+{"keyword": "The Modular Monolith Is What You Actually Want", "platform": "devto", "value": 7.0, "timestamp": "2026-11-30T14:00:00Z"}
+{"keyword": "I Built a Jury for Pull Requests: What Fly.io Sprites Taught Me About \"Tests Pass\"", "platform": "devto", "value": 9.0, "timestamp": "2026-11-30T15:18:37Z"}
+{"keyword": "Fieldline: Launch Your Own Field Service App, With a Scheduler That Plans the Week", "platform": "devto", "value": 0.0, "timestamp": "2026-12-01T04:11:34Z"}
+{"keyword": "Day 96: A Private Key in the State File and a 409 That Meant Something Else", "platform": "devto", "value": 22.0, "timestamp": "2026-11-30T18:00:00Z"}
+{"keyword": "Hacker Mode: Turn Your Terminal Into a Live Network War Room in 15 Minutes", "platform": "devto", "value": 3.0, "timestamp": "2026-11-30T23:34:58Z"}
+{"keyword": "The Industry Is Racing to Give Agents Autonomy. I Spent the Quarter Building Brakes.", "platform": "devto", "value": 18.0, "timestamp": "2026-11-30T16:00:00Z"}
+{"keyword": "Beyond the IDE: Installing & Running Google Cloud Data Agent Kit in the Antigravity App", "platform": "devto", "value": 6.0, "timestamp": "2026-12-01T04:33:37Z"}
+{"keyword": "Pre-Inference Guardrails & Prompt DLP: Stopping PII, Secrets & Prompt Injection Before Your LLM", "platform": "devto", "value": 3.0, "timestamp": "2026-12-01T09:42:23Z"}
+{"keyword": "TPU Agent Suite: Onboard, Profile and Tune PyTorch on Cloud TPU", "platform": "devto", "value": 6.0, "timestamp": "2026-12-01T00:30:32Z"}
+{"keyword": "TorchTPU Performance: Execution Modes, XProf and Pallas Kernels", "platform": "devto", "value": 6.0, "timestamp": "2026-12-01T00:26:15Z"}
+{"keyword": "vLLM and SGLang on TPU: Production Serving with llm-d 1.0", "platform": "devto", "value": 5.0, "timestamp": "2026-12-01T00:28:25Z"}
+{"keyword": "Connect Claude Code or Codex to a Raspberry Pi Without Sharing Your Password", "platform": "devto", "value": 4.0, "timestamp": "2026-12-01T07:41:00Z"}
+{"keyword": "Anthropic cryptography breakthrough claim: what the workshop page, git history and review group actu", "platform": "devto", "value": 2.0, "timestamp": "2026-11-30T17:30:00Z"}
