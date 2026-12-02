@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-03",
+  "category": "trend",
+  "article_count": 45,
+  "source_count": 2,
+  "matched_count": 45,
+  "top_entities": [
+    {
+      "name": "gtc",
+      "count": 1
+    },
+    {
+      "name": "박재현",
+      "count": 1
+    },
+    {
+      "name": "선박",
+      "count": 1
+    },
+    {
+      "name": "서울지하철",
+      "count": 1
+    },
+    {
+      "name": "박수홍",
+      "count": 1
+    },
+    {
+      "name": "저스틴",
+      "count": 1
+    },
+    {
+      "name": "삼성디스플레이",
+      "count": 1
+    },
+    {
+      "name": "박보검",
+      "count": 1
+    },
+    {
+      "name": "베스티",
+      "count": 1
+    },
+    {
+      "name": "파울루 벤투",
+      "count": 1
+    },
+    {
+      "name": "거점 국립 대학교",
+      "count": 1
+    },
+    {
+      "name": "더스쿠프",
+      "count": 1
+    },
+    {
+      "name": "신세계백화점",
+      "count": 1
+    },
+    {
+      "name": "로스 앤젤레스 fc",
+      "count": 1
+    },
+    {
+      "name": "빈곤",
+      "count": 1
+    },
+    {
+      "name": "미래에셋",
+      "count": 1
+    },
+    {
+      "name": "텔레비전",
+      "count": 1
+    },
+    {
+      "name": "오마이뉴스",
+      "count": 1
+    },
+    {
+      "name": "국채",
+      "count": 1
+    },
+    {
+      "name": "경기남부광역철도",
+      "count": 1
+    }
+  ],
+  "sources": {
+    "google_trending": 30,
+    "wikipedia": 15
+  },
+  "generated_at": "2026-12-02T17:15:11.192287+00:00"
+}
