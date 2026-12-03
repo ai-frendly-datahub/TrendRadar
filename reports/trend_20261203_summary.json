@@ -1,94 +1,94 @@
 {
   "date": "2026-12-03",
   "category": "trend",
-  "article_count": 45,
+  "article_count": 70,
   "source_count": 2,
-  "matched_count": 45,
+  "matched_count": 70,
   "top_entities": [
     {
-      "name": "gtc",
+      "name": "Machine learning",
+      "count": 2
+    },
+    {
+      "name": "World Wide Web",
+      "count": 2
+    },
+    {
+      "name": "K-pop",
+      "count": 2
+    },
+    {
+      "name": "YouTube",
+      "count": 2
+    },
+    {
+      "name": "Artificial intelligence",
+      "count": 2
+    },
+    {
+      "name": "Python (programming language)",
+      "count": 2
+    },
+    {
+      "name": "Samsung",
+      "count": 2
+    },
+    {
+      "name": "South Korea",
+      "count": 2
+    },
+    {
+      "name": "Netflix",
+      "count": 2
+    },
+    {
+      "name": "Bitcoin",
+      "count": 2
+    },
+    {
+      "name": "Climate change",
+      "count": 2
+    },
+    {
+      "name": "Electric vehicle",
+      "count": 2
+    },
+    {
+      "name": "E-commerce",
+      "count": 2
+    },
+    {
+      "name": "OpenAI",
+      "count": 2
+    },
+    {
+      "name": "Seoul",
+      "count": 2
+    },
+    {
+      "name": "국민주권의날",
       "count": 1
     },
     {
-      "name": "박재현",
+      "name": "경주기행",
       "count": 1
     },
     {
-      "name": "선박",
+      "name": "bitcoin",
       "count": 1
     },
     {
-      "name": "서울지하철",
+      "name": "agf",
       "count": 1
     },
     {
-      "name": "박수홍",
-      "count": 1
-    },
-    {
-      "name": "저스틴",
-      "count": 1
-    },
-    {
-      "name": "삼성디스플레이",
-      "count": 1
-    },
-    {
-      "name": "박보검",
-      "count": 1
-    },
-    {
-      "name": "베스티",
-      "count": 1
-    },
-    {
-      "name": "파울루 벤투",
-      "count": 1
-    },
-    {
-      "name": "거점 국립 대학교",
-      "count": 1
-    },
-    {
-      "name": "더스쿠프",
-      "count": 1
-    },
-    {
-      "name": "신세계백화점",
-      "count": 1
-    },
-    {
-      "name": "로스 앤젤레스 fc",
-      "count": 1
-    },
-    {
-      "name": "빈곤",
-      "count": 1
-    },
-    {
-      "name": "미래에셋",
-      "count": 1
-    },
-    {
-      "name": "텔레비전",
-      "count": 1
-    },
-    {
-      "name": "오마이뉴스",
-      "count": 1
-    },
-    {
-      "name": "국채",
-      "count": 1
-    },
-    {
-      "name": "경기남부광역철도",
+      "name": "창원 lg 대 안양 정관장",
       "count": 1
     }
   ],
   "sources": {
-    "google_trending": 30,
-    "wikipedia": 15
+    "google_trending": 40,
+    "wikipedia": 30
   },
-  "generated_at": "2026-12-02T17:15:11.192287+00:00"
+  "generated_at": "2026-12-03T12:15:38.245144+00:00"
 }
