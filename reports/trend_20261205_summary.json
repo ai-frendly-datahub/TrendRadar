@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-05",
+  "category": "trend",
+  "article_count": 115,
+  "source_count": 2,
+  "matched_count": 115,
+  "top_entities": [
+    {
+      "name": "Climate change",
+      "count": 3
+    },
+    {
+      "name": "Seoul",
+      "count": 3
+    },
+    {
+      "name": "South Korea",
+      "count": 3
+    },
+    {
+      "name": "Python (programming language)",
+      "count": 3
+    },
+    {
+      "name": "Artificial intelligence",
+      "count": 3
+    },
+    {
+      "name": "E-commerce",
+      "count": 3
+    },
+    {
+      "name": "K-pop",
+      "count": 3
+    },
+    {
+      "name": "World Wide Web",
+      "count": 3
+    },
+    {
+      "name": "Samsung",
+      "count": 3
+    },
+    {
+      "name": "Netflix",
+      "count": 3
+    },
+    {
+      "name": "Bitcoin",
+      "count": 3
+    },
+    {
+      "name": "YouTube",
+      "count": 3
+    },
+    {
+      "name": "OpenAI",
+      "count": 3
+    },
+    {
+      "name": "Electric vehicle",
+      "count": 3
+    },
+    {
+      "name": "Machine learning",
+      "count": 3
+    },
+    {
+      "name": "알나스르 대 알콰디시야흐",
+      "count": 1
+    },
+    {
+      "name": "안성훈",
+      "count": 1
+    },
+    {
+      "name": "노인 돌봄",
+      "count": 1
+    },
+    {
+      "name": "전공의",
+      "count": 1
+    },
+    {
+      "name": "박관천",
+      "count": 1
+    }
+  ],
+  "sources": {
+    "google_trending": 70,
+    "wikipedia": 45
+  },
+  "generated_at": "2026-12-04T18:41:08.518459+00:00"
+}
