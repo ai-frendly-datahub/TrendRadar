@@ -1,94 +1,94 @@
 {
   "date": "2026-12-04",
   "category": "trend",
-  "article_count": 80,
+  "article_count": 105,
   "source_count": 2,
-  "matched_count": 80,
+  "matched_count": 105,
   "top_entities": [
     {
-      "name": "Python (programming language)",
-      "count": 2
-    },
-    {
-      "name": "Artificial intelligence",
-      "count": 2
-    },
-    {
-      "name": "Machine learning",
-      "count": 2
-    },
-    {
-      "name": "K-pop",
-      "count": 2
-    },
-    {
-      "name": "World Wide Web",
-      "count": 2
-    },
-    {
       "name": "South Korea",
-      "count": 2
+      "count": 3
     },
     {
-      "name": "Samsung",
-      "count": 2
-    },
-    {
-      "name": "Netflix",
-      "count": 2
-    },
-    {
-      "name": "Bitcoin",
-      "count": 2
-    },
-    {
-      "name": "Climate change",
-      "count": 2
+      "name": "Python (programming language)",
+      "count": 3
     },
     {
       "name": "Electric vehicle",
-      "count": 2
+      "count": 3
+    },
+    {
+      "name": "Climate change",
+      "count": 3
+    },
+    {
+      "name": "Bitcoin",
+      "count": 3
+    },
+    {
+      "name": "Netflix",
+      "count": 3
+    },
+    {
+      "name": "Samsung",
+      "count": 3
+    },
+    {
+      "name": "World Wide Web",
+      "count": 3
+    },
+    {
+      "name": "K-pop",
+      "count": 3
+    },
+    {
+      "name": "Machine learning",
+      "count": 3
+    },
+    {
+      "name": "Artificial intelligence",
+      "count": 3
     },
     {
       "name": "E-commerce",
-      "count": 2
-    },
-    {
-      "name": "YouTube",
-      "count": 2
-    },
-    {
-      "name": "OpenAI",
-      "count": 2
+      "count": 3
     },
     {
       "name": "Seoul",
-      "count": 2
+      "count": 3
     },
     {
-      "name": "검사",
+      "name": "YouTube",
+      "count": 3
+    },
+    {
+      "name": "OpenAI",
+      "count": 3
+    },
+    {
+      "name": "문현빈",
       "count": 1
     },
     {
-      "name": "계엄",
+      "name": "김건학",
       "count": 1
     },
     {
-      "name": "스팸",
+      "name": "굿모닝충청",
       "count": 1
     },
     {
-      "name": "삼성전기",
+      "name": "주사",
       "count": 1
     },
     {
-      "name": "토트넘 홋스퍼 fc",
+      "name": "김병만",
       "count": 1
     }
   ],
   "sources": {
-    "google_trending": 50,
-    "wikipedia": 30
+    "google_trending": 60,
+    "wikipedia": 45
   },
-  "generated_at": "2026-12-03T21:20:29.356251+00:00"
+  "generated_at": "2026-12-04T10:56:10.173564+00:00"
 }

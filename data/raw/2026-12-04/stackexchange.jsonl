@@ -58,3 +58,63 @@
 {"keyword": "Why does Milvus reject text shorter than a VARCHAR field’s max_length?", "platform": "stackexchange", "value": 3.0, "timestamp": "1796288763"}
 {"keyword": "Selecting an empirical research scope for automated code review in microservices", "platform": "stackexchange", "value": -10.0, "timestamp": "1796301144"}
 {"keyword": "How can I read a CSV file using Python?", "platform": "stackexchange", "value": -16.0, "timestamp": "1796290406"}
+{"keyword": "How to determine whether security.jwt.secret is used for JWT signing in a Spring Boot application?", "platform": "stackexchange", "value": -2.0, "timestamp": "1796379101"}
+{"keyword": "How to allow another directory path for an existing Docker/sbx sandbox?", "platform": "stackexchange", "value": 1.0, "timestamp": "1796378769"}
+{"keyword": "The command to globally uninstall &quot;bw&quot; from npm doesn&#39;t work", "platform": "stackexchange", "value": -3.0, "timestamp": "1796376694"}
+{"keyword": "The exact definition of &#39;relatively simple polygon&#39;", "platform": "stackexchange", "value": -1.0, "timestamp": "1796375625"}
+{"keyword": "How does this code passes...I hate AI because it can&#39;t answer this question", "platform": "stackexchange", "value": -5.0, "timestamp": "1796367503"}
+{"keyword": "how to use the middleware.ts in next.js or I want to separate the seller portal from customer facing", "platform": "stackexchange", "value": -5.0, "timestamp": "1796368577"}
+{"keyword": "I am not able to get this functions, please help explaining it", "platform": "stackexchange", "value": -12.0, "timestamp": "1796357490"}
+{"keyword": "VdoCipher Android TV playback returns 2133 “Security checks failed”", "platform": "stackexchange", "value": -1.0, "timestamp": "1796366017"}
+{"keyword": "Best practices for handling large screens / foldables in iOS WKWebView mobile-only apps (App Store R", "platform": "stackexchange", "value": -2.0, "timestamp": "1796364442"}
+{"keyword": "Email OTP Style", "platform": "stackexchange", "value": -4.0, "timestamp": "1796355522"}
+{"keyword": "Why does a pre-epoch ISO timestamp become positive at microsecond precision?", "platform": "stackexchange", "value": 2.0, "timestamp": "1796354137"}
+{"keyword": "Why does scanning primary-key ranges return fewer rows than expected in Milvus 2.5.6?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796353721"}
+{"keyword": "Valid syntax on Windows, invalid syntax on Linux Mint", "platform": "stackexchange", "value": -5.0, "timestamp": "1796343709"}
+{"keyword": "Cancel Navigation Intent Not Working in Background / Locked Phone State", "platform": "stackexchange", "value": -3.0, "timestamp": "1796363529"}
+{"keyword": "Workflow with schedule does not run at any time", "platform": "stackexchange", "value": -5.0, "timestamp": "1796337674"}
+{"keyword": "Add an If-Then-Else for user input", "platform": "stackexchange", "value": 3.0, "timestamp": "1796299263"}
+{"keyword": "How to compile C++26 code about reflection, when working with a build system like CMake? unrecognize", "platform": "stackexchange", "value": 2.0, "timestamp": "1796322604"}
+{"keyword": "testdriven.io git repo access for complete_python_testing_guide_project", "platform": "stackexchange", "value": -11.0, "timestamp": "1796338244"}
+{"keyword": "Need to add newline to &quot;diff&quot; output formatted with &quot;--old-line-format=%l;OLD&quot;", "platform": "stackexchange", "value": 0.0, "timestamp": "1796332290"}
+{"keyword": "Design the software based on the user stories and functional requirements", "platform": "stackexchange", "value": -7.0, "timestamp": "1796351760"}
+{"keyword": "Different evaluation of &quot;(( a1[a2[i]] ))&quot; when a1 is associative array", "platform": "stackexchange", "value": 1.0, "timestamp": "1796301894"}
+{"keyword": "How to implement a table editor in C using dynamic memory, structs and pointers?", "platform": "stackexchange", "value": 1.0, "timestamp": "1796288259"}
+{"keyword": "az devops project create fails with error TF50309 despite permissions", "platform": "stackexchange", "value": -1.0, "timestamp": "1796307184"}
+{"keyword": "How to identify usage of a JWT secret property and migrate it to a secret store for rotation?", "platform": "stackexchange", "value": -5.0, "timestamp": "1796310968"}
+{"keyword": "Apache NiFi 1.23: Blank error modal (HTTP 409 Conflict) when updating a Parameter Context", "platform": "stackexchange", "value": -2.0, "timestamp": "1796334739"}
+{"keyword": "GBIF Download in R stops at 10200 records", "platform": "stackexchange", "value": 2.0, "timestamp": "1796291662"}
+{"keyword": "Generate all vectors of ints from a master vector treating the value in each position in master as t", "platform": "stackexchange", "value": 3.0, "timestamp": "1796318024"}
+{"keyword": "Autoreconf generates a configure file that says openssl is too old of a version, but it isn&#39;t", "platform": "stackexchange", "value": -5.0, "timestamp": "1796326096"}
+{"keyword": "How do I drag an object using the HTML canvas in js?", "platform": "stackexchange", "value": -4.0, "timestamp": "1796325932"}
+{"keyword": "How do I add a WhatsApp order button to WooCommerce products only in a specific category?", "platform": "stackexchange", "value": 3.0, "timestamp": "1796301441"}
+{"keyword": "How to determine whether security.jwt.secret is used for JWT signing in a Spring Boot application?", "platform": "stackexchange", "value": -2.0, "timestamp": "1796379101"}
+{"keyword": "How to allow another directory path for an existing Docker/sbx sandbox?", "platform": "stackexchange", "value": 1.0, "timestamp": "1796378769"}
+{"keyword": "The command to globally uninstall &quot;bw&quot; from npm doesn&#39;t work", "platform": "stackexchange", "value": -3.0, "timestamp": "1796376694"}
+{"keyword": "The exact definition of &#39;relatively simple polygon&#39;", "platform": "stackexchange", "value": -1.0, "timestamp": "1796375625"}
+{"keyword": "How does this code passes...I hate AI because it can&#39;t answer this question", "platform": "stackexchange", "value": -5.0, "timestamp": "1796367503"}
+{"keyword": "how to use the middleware.ts in next.js or I want to separate the seller portal from customer facing", "platform": "stackexchange", "value": -5.0, "timestamp": "1796368577"}
+{"keyword": "I am not able to get this functions, please help explaining it", "platform": "stackexchange", "value": -12.0, "timestamp": "1796357490"}
+{"keyword": "VdoCipher Android TV playback returns 2133 “Security checks failed”", "platform": "stackexchange", "value": -1.0, "timestamp": "1796366017"}
+{"keyword": "Best practices for handling large screens / foldables in iOS WKWebView mobile-only apps (App Store R", "platform": "stackexchange", "value": -2.0, "timestamp": "1796364442"}
+{"keyword": "Email OTP Style", "platform": "stackexchange", "value": -4.0, "timestamp": "1796355522"}
+{"keyword": "Why does a pre-epoch ISO timestamp become positive at microsecond precision?", "platform": "stackexchange", "value": 2.0, "timestamp": "1796354137"}
+{"keyword": "Why does scanning primary-key ranges return fewer rows than expected in Milvus 2.5.6?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796353721"}
+{"keyword": "Valid syntax on Windows, invalid syntax on Linux Mint", "platform": "stackexchange", "value": -5.0, "timestamp": "1796343709"}
+{"keyword": "Cancel Navigation Intent Not Working in Background / Locked Phone State", "platform": "stackexchange", "value": -3.0, "timestamp": "1796363529"}
+{"keyword": "Workflow with schedule does not run at any time", "platform": "stackexchange", "value": -5.0, "timestamp": "1796337674"}
+{"keyword": "Add an If-Then-Else for user input", "platform": "stackexchange", "value": 3.0, "timestamp": "1796299263"}
+{"keyword": "How to compile C++26 code about reflection, when working with a build system like CMake? unrecognize", "platform": "stackexchange", "value": 2.0, "timestamp": "1796322604"}
+{"keyword": "testdriven.io git repo access for complete_python_testing_guide_project", "platform": "stackexchange", "value": -11.0, "timestamp": "1796338244"}
+{"keyword": "Need to add newline to &quot;diff&quot; output formatted with &quot;--old-line-format=%l;OLD&quot;", "platform": "stackexchange", "value": 0.0, "timestamp": "1796332290"}
+{"keyword": "Design the software based on the user stories and functional requirements", "platform": "stackexchange", "value": -7.0, "timestamp": "1796351760"}
+{"keyword": "Different evaluation of &quot;(( a1[a2[i]] ))&quot; when a1 is associative array", "platform": "stackexchange", "value": 1.0, "timestamp": "1796301894"}
+{"keyword": "How to implement a table editor in C using dynamic memory, structs and pointers?", "platform": "stackexchange", "value": 1.0, "timestamp": "1796288259"}
+{"keyword": "az devops project create fails with error TF50309 despite permissions", "platform": "stackexchange", "value": -1.0, "timestamp": "1796307184"}
+{"keyword": "How to identify usage of a JWT secret property and migrate it to a secret store for rotation?", "platform": "stackexchange", "value": -5.0, "timestamp": "1796310968"}
+{"keyword": "Apache NiFi 1.23: Blank error modal (HTTP 409 Conflict) when updating a Parameter Context", "platform": "stackexchange", "value": -2.0, "timestamp": "1796334739"}
+{"keyword": "GBIF Download in R stops at 10200 records", "platform": "stackexchange", "value": 2.0, "timestamp": "1796291662"}
+{"keyword": "Generate all vectors of ints from a master vector treating the value in each position in master as t", "platform": "stackexchange", "value": 3.0, "timestamp": "1796318024"}
+{"keyword": "Autoreconf generates a configure file that says openssl is too old of a version, but it isn&#39;t", "platform": "stackexchange", "value": -5.0, "timestamp": "1796326096"}
+{"keyword": "How do I drag an object using the HTML canvas in js?", "platform": "stackexchange", "value": -4.0, "timestamp": "1796325932"}
+{"keyword": "How do I add a WhatsApp order button to WooCommerce products only in a specific category?", "platform": "stackexchange", "value": 3.0, "timestamp": "1796301441"}
