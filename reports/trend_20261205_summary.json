@@ -1,13 +1,21 @@
 {
   "date": "2026-12-05",
   "category": "trend",
-  "article_count": 115,
+  "article_count": 128,
   "source_count": 2,
-  "matched_count": 115,
+  "matched_count": 128,
   "top_entities": [
     {
+      "name": "Netflix",
+      "count": 4
+    },
+    {
       "name": "Climate change",
-      "count": 3
+      "count": 4
+    },
+    {
+      "name": "OpenAI",
+      "count": 4
     },
     {
       "name": "Seoul",
@@ -26,7 +34,7 @@
       "count": 3
     },
     {
-      "name": "E-commerce",
+      "name": "Machine learning",
       "count": 3
     },
     {
@@ -42,19 +50,7 @@
       "count": 3
     },
     {
-      "name": "Netflix",
-      "count": 3
-    },
-    {
       "name": "Bitcoin",
-      "count": 3
-    },
-    {
-      "name": "YouTube",
-      "count": 3
-    },
-    {
-      "name": "OpenAI",
       "count": 3
     },
     {
@@ -62,33 +58,37 @@
       "count": 3
     },
     {
-      "name": "Machine learning",
+      "name": "E-commerce",
       "count": 3
     },
     {
-      "name": "알나스르 대 알콰디시야흐",
+      "name": "YouTube",
+      "count": 3
+    },
+    {
+      "name": "김병만",
+      "count": 2
+    },
+    {
+      "name": "로봇",
       "count": 1
     },
     {
-      "name": "안성훈",
+      "name": "삼성바이오로직스",
       "count": 1
     },
     {
-      "name": "노인 돌봄",
+      "name": "단체교섭",
       "count": 1
     },
     {
-      "name": "전공의",
-      "count": 1
-    },
-    {
-      "name": "박관천",
+      "name": "이란",
       "count": 1
     }
   ],
   "sources": {
-    "google_trending": 70,
-    "wikipedia": 45
+    "google_trending": 80,
+    "wikipedia": 48
   },
-  "generated_at": "2026-12-04T18:41:08.518459+00:00"
+  "generated_at": "2026-12-05T03:20:33.134460+00:00"
 }
