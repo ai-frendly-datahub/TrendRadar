@@ -1,9 +1,9 @@
 {
   "date": "2026-12-06",
   "category": "trend",
-  "article_count": 150,
+  "article_count": 160,
   "source_count": 2,
-  "matched_count": 150,
+  "matched_count": 160,
   "top_entities": [
     {
       "name": "Seoul",
@@ -70,25 +70,25 @@
       "count": 2
     },
     {
-      "name": "노팅엄 포레스트 대 브라이턴",
+      "name": "육아휴직",
       "count": 1
     },
     {
-      "name": "프로시노네 대 인테르",
+      "name": "남대문시장",
       "count": 1
     },
     {
-      "name": "liga inggris",
+      "name": "은마아파트",
       "count": 1
     },
     {
-      "name": "아데산야",
+      "name": "조원태",
       "count": 1
     }
   ],
   "sources": {
-    "google_trending": 90,
+    "google_trending": 100,
     "wikipedia": 60
   },
-  "generated_at": "2026-12-05T18:37:34.166680+00:00"
+  "generated_at": "2026-12-06T02:58:46.327367+00:00"
 }
