@@ -28,3 +28,63 @@
 {"keyword": "laravel new (Rust) fails: expected string but found table at index 0", "platform": "stackexchange", "value": 2.0, "timestamp": "1796430718"}
 {"keyword": "How can I translate alt text by toggling it?", "platform": "stackexchange", "value": 5.0, "timestamp": "1796409950"}
 {"keyword": "Convert ARM64 assembly to C", "platform": "stackexchange", "value": -7.0, "timestamp": "1796492640"}
+{"keyword": "Unstapled and the kids", "platform": "stackexchange", "value": -3.0, "timestamp": "1796610361"}
+{"keyword": "Does any SDL function change the rounding mode in the MXCSR register?", "platform": "stackexchange", "value": 3.0, "timestamp": "1796602865"}
+{"keyword": "Drop the filename from the full path", "platform": "stackexchange", "value": 0.0, "timestamp": "1796606406"}
+{"keyword": "How to write this C code without bunch of for loops?", "platform": "stackexchange", "value": 6.0, "timestamp": "1796561554"}
+{"keyword": "Change default auto-completed package import in Visual Studio IntelliSense", "platform": "stackexchange", "value": 0.0, "timestamp": "1796596078"}
+{"keyword": "How to fix unstable response and steady-state error in a python RK4 state space PD controller simula", "platform": "stackexchange", "value": 2.0, "timestamp": "1796601480"}
+{"keyword": "Updated Lambda function from Node.js 22 to 26 and now getting response from Alexa Skill &quot;There", "platform": "stackexchange", "value": 2.0, "timestamp": "1796593429"}
+{"keyword": "Inference engineering", "platform": "stackexchange", "value": -5.0, "timestamp": "1796590981"}
+{"keyword": "How to deal with empty elements of an array?", "platform": "stackexchange", "value": 2.0, "timestamp": "1796584404"}
+{"keyword": "best way to handle to catch exception not defined in all environments", "platform": "stackexchange", "value": 3.0, "timestamp": "1796589944"}
+{"keyword": "Android Battery Optimizations", "platform": "stackexchange", "value": -7.0, "timestamp": "1796588321"}
+{"keyword": "How to incrementally learn about pointers until I know how to make super complex declarations?", "platform": "stackexchange", "value": -9.0, "timestamp": "1796570633"}
+{"keyword": "What happens if I modify sys.lazy_modules?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796566703"}
+{"keyword": "What is the correct terminology for methods defined on a metaclass?", "platform": "stackexchange", "value": 2.0, "timestamp": "1796567987"}
+{"keyword": "How do I map the property of one class to another using Mapster in ASP.NET Core 10", "platform": "stackexchange", "value": 0.0, "timestamp": "1796579153"}
+{"keyword": "Why didn&#39;t postponed annotations become the default?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796575807"}
+{"keyword": "transformers, pytorch: fine-tuning some LLMs (~12B parameters) on GPU causes nan grads", "platform": "stackexchange", "value": 1.0, "timestamp": "1796583587"}
+{"keyword": "How can I handle or bypass GuardThread checks when porting an Android application to Nintendo Switch", "platform": "stackexchange", "value": -2.0, "timestamp": "1796581464"}
+{"keyword": "How do I write an applet in Java?", "platform": "stackexchange", "value": -14.0, "timestamp": "1796567438"}
+{"keyword": "How do I fix this triangle?", "platform": "stackexchange", "value": 3.0, "timestamp": "1796529752"}
+{"keyword": "How to map anilist anime id to different tracking platform database like tvdb or tmdb", "platform": "stackexchange", "value": -9.0, "timestamp": "1796566637"}
+{"keyword": "Trying to print OK for a server health check using Spring boot", "platform": "stackexchange", "value": -6.0, "timestamp": "1796560154"}
+{"keyword": "Why does Python 3.7+ treat a module as a function in this specific case?", "platform": "stackexchange", "value": 4.0, "timestamp": "1796484027"}
+{"keyword": "What are the best books for operating system penetration testing?", "platform": "stackexchange", "value": -8.0, "timestamp": "1796554705"}
+{"keyword": "Constants in C++ in 26", "platform": "stackexchange", "value": -5.0, "timestamp": "1796469256"}
+{"keyword": "Passing string from configure script/makefile to include directive", "platform": "stackexchange", "value": 0.0, "timestamp": "1796496999"}
+{"keyword": "How do I mitigate &quot;Got packet bigger than &#39;max_allowed_packet&#39; bytes&quot; in MySQL", "platform": "stackexchange", "value": 1.0, "timestamp": "1796528931"}
+{"keyword": "&quot;Apologies, you do not have permission to view drafts.&quot;", "platform": "stackexchange", "value": -11.0, "timestamp": "1796497075"}
+{"keyword": "Why evaluating annotations containing a lazy import doesn&#39;t reify it?", "platform": "stackexchange", "value": 1.0, "timestamp": "1796490624"}
+{"keyword": "Invalid threads when calling join method", "platform": "stackexchange", "value": 1.0, "timestamp": "1796495925"}
+{"keyword": "Unstapled and the kids", "platform": "stackexchange", "value": -3.0, "timestamp": "1796610361"}
+{"keyword": "Does any SDL function change the rounding mode in the MXCSR register?", "platform": "stackexchange", "value": 3.0, "timestamp": "1796602865"}
+{"keyword": "Drop the filename from the full path", "platform": "stackexchange", "value": 0.0, "timestamp": "1796606406"}
+{"keyword": "How to write this C code without bunch of for loops?", "platform": "stackexchange", "value": 6.0, "timestamp": "1796561554"}
+{"keyword": "Change default auto-completed package import in Visual Studio IntelliSense", "platform": "stackexchange", "value": 0.0, "timestamp": "1796596078"}
+{"keyword": "Updated Lambda function from Node.js 22 to 26 and now getting response from Alexa Skill &quot;There", "platform": "stackexchange", "value": 2.0, "timestamp": "1796593429"}
+{"keyword": "How to fix unstable response and steady-state error in a python RK4 state space PD controller simula", "platform": "stackexchange", "value": 2.0, "timestamp": "1796601480"}
+{"keyword": "Inference engineering", "platform": "stackexchange", "value": -5.0, "timestamp": "1796590981"}
+{"keyword": "How to deal with empty elements of an array?", "platform": "stackexchange", "value": 2.0, "timestamp": "1796584404"}
+{"keyword": "best way to handle to catch exception not defined in all environments", "platform": "stackexchange", "value": 3.0, "timestamp": "1796589944"}
+{"keyword": "Android Battery Optimizations", "platform": "stackexchange", "value": -7.0, "timestamp": "1796588321"}
+{"keyword": "How to incrementally learn about pointers until I know how to make super complex declarations?", "platform": "stackexchange", "value": -9.0, "timestamp": "1796570633"}
+{"keyword": "What happens if I modify sys.lazy_modules?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796566703"}
+{"keyword": "How do I map the property of one class to another using Mapster in ASP.NET Core 10", "platform": "stackexchange", "value": 0.0, "timestamp": "1796579153"}
+{"keyword": "What is the correct terminology for methods defined on a metaclass?", "platform": "stackexchange", "value": 2.0, "timestamp": "1796567987"}
+{"keyword": "transformers, pytorch: fine-tuning some LLMs (~12B parameters) on GPU causes nan grads", "platform": "stackexchange", "value": 1.0, "timestamp": "1796583587"}
+{"keyword": "Why didn&#39;t postponed annotations become the default?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796575807"}
+{"keyword": "How can I handle or bypass GuardThread checks when porting an Android application to Nintendo Switch", "platform": "stackexchange", "value": -2.0, "timestamp": "1796581464"}
+{"keyword": "How do I write an applet in Java?", "platform": "stackexchange", "value": -14.0, "timestamp": "1796567438"}
+{"keyword": "How do I fix this triangle?", "platform": "stackexchange", "value": 3.0, "timestamp": "1796529752"}
+{"keyword": "How to map anilist anime id to different tracking platform database like tvdb or tmdb", "platform": "stackexchange", "value": -9.0, "timestamp": "1796566637"}
+{"keyword": "Trying to print OK for a server health check using Spring boot", "platform": "stackexchange", "value": -6.0, "timestamp": "1796560154"}
+{"keyword": "Why does Python 3.7+ treat a module as a function in this specific case?", "platform": "stackexchange", "value": 4.0, "timestamp": "1796484027"}
+{"keyword": "What are the best books for operating system penetration testing?", "platform": "stackexchange", "value": -8.0, "timestamp": "1796554705"}
+{"keyword": "Constants in C++ in 26", "platform": "stackexchange", "value": -5.0, "timestamp": "1796469256"}
+{"keyword": "Passing string from configure script/makefile to include directive", "platform": "stackexchange", "value": 0.0, "timestamp": "1796496999"}
+{"keyword": "How do I mitigate &quot;Got packet bigger than &#39;max_allowed_packet&#39; bytes&quot; in MySQL", "platform": "stackexchange", "value": 1.0, "timestamp": "1796528931"}
+{"keyword": "&quot;Apologies, you do not have permission to view drafts.&quot;", "platform": "stackexchange", "value": -11.0, "timestamp": "1796497075"}
+{"keyword": "Why evaluating annotations containing a lazy import doesn&#39;t reify it?", "platform": "stackexchange", "value": 1.0, "timestamp": "1796490624"}
+{"keyword": "Invalid threads when calling join method", "platform": "stackexchange", "value": 1.0, "timestamp": "1796495925"}
