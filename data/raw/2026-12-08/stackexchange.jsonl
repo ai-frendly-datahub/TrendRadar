@@ -28,3 +28,63 @@
 {"keyword": "Docker sandbox run error: cannot create sandbox: failed to run sandbox container", "platform": "stackexchange", "value": 0.0, "timestamp": "1796631697"}
 {"keyword": "Does YouTube Shopping auto-tagging apply to Shorts uploaded via the Data API (videos.insert)?", "platform": "stackexchange", "value": 1.0, "timestamp": "1796625269"}
 {"keyword": "Can a lazy import be resolved without being replaced?", "platform": "stackexchange", "value": 2.0, "timestamp": "1796634322"}
+{"keyword": "Tools or proxies for sub-second live WebRTC session handoff across Kubernetes GPU nodes during Karpe", "platform": "stackexchange", "value": -2.0, "timestamp": "1796713360"}
+{"keyword": "Abstract Class Help C#", "platform": "stackexchange", "value": -7.0, "timestamp": "1796709017"}
+{"keyword": "Why does vsgGetIQScale() return NaN after vsgSetLevel() succeeds on a VSG60A?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796703765"}
+{"keyword": "After the user adjusts width of a resize element, how can I make that element return to being dynami", "platform": "stackexchange", "value": 1.0, "timestamp": "1796699626"}
+{"keyword": "Creating a Nesting Dictionary out of a CSV file", "platform": "stackexchange", "value": 1.0, "timestamp": "1796696410"}
+{"keyword": "I am unable to get this code, someone please explain me", "platform": "stackexchange", "value": -16.0, "timestamp": "1796702383"}
+{"keyword": "Why does my compile-time type-list Filter give nested lists instead of a flat list?", "platform": "stackexchange", "value": 4.0, "timestamp": "1796676760"}
+{"keyword": "What audio file should I use for this thing I am making? (Pickcode)", "platform": "stackexchange", "value": -5.0, "timestamp": "1796699449"}
+{"keyword": "I am not able to understand this code please explain in simple words", "platform": "stackexchange", "value": -14.0, "timestamp": "1796701552"}
+{"keyword": "How to include minutes with no readings when aggregating temperature data?", "platform": "stackexchange", "value": 2.0, "timestamp": "1796695849"}
+{"keyword": "I am working on a financial wellness web application. I am facing an issue with the Debt-to-Net-Wort", "platform": "stackexchange", "value": -15.0, "timestamp": "1796701157"}
+{"keyword": "p5.js Function with mouseOver() to make an image disappear when cursor moves onto image and reappear", "platform": "stackexchange", "value": -2.0, "timestamp": "1796697557"}
+{"keyword": "add new column in df2 with the number of occurences of each unique string in df1", "platform": "stackexchange", "value": 2.0, "timestamp": "1796662544"}
+{"keyword": "Bizarre issue with string Listbox returning indicies?", "platform": "stackexchange", "value": -6.0, "timestamp": "1796691791"}
+{"keyword": "Is there an opposite of the memmove function, treating overlap the other way?", "platform": "stackexchange", "value": 1.0, "timestamp": "1796682999"}
+{"keyword": "Does calling getAnalytics initialize the analytics system? (What other side effects might it have?)", "platform": "stackexchange", "value": 0.0, "timestamp": "1796660242"}
+{"keyword": "How can I get javascript to show a link instead of the code?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796684457"}
+{"keyword": "Blazor Server project fails to build after updating to SDK 11, RZ10012 Found markup element with une", "platform": "stackexchange", "value": 2.0, "timestamp": "1796682007"}
+{"keyword": "Where to get old versions of the gcc ARM toolchain (arm-none-eabi)?", "platform": "stackexchange", "value": -2.0, "timestamp": "1796683383"}
+{"keyword": "The Kernel crashed while executing code in the current cell from keras.applications.vgg16 import VGG", "platform": "stackexchange", "value": 1.0, "timestamp": "1796667818"}
+{"keyword": "Can&#39;t import .glb file in Vue.js project", "platform": "stackexchange", "value": 1.0, "timestamp": "1796679428"}
+{"keyword": "How can I initialize a patterned 2-dimensional array more simply?", "platform": "stackexchange", "value": 10.0, "timestamp": "1796561554"}
+{"keyword": "Emit line + point in the geometry shader", "platform": "stackexchange", "value": 0.0, "timestamp": "1796675922"}
+{"keyword": "Call a function for every img", "platform": "stackexchange", "value": 1.0, "timestamp": "1796611979"}
+{"keyword": "How to access an itertool.grouper inside a list comprehension?", "platform": "stackexchange", "value": 4.0, "timestamp": "1796647062"}
+{"keyword": "Google Apps Script - getting a cell value and setting another cell to that value", "platform": "stackexchange", "value": -3.0, "timestamp": "1796671763"}
+{"keyword": "power bi hiding columns not selected", "platform": "stackexchange", "value": -5.0, "timestamp": "1796667618"}
+{"keyword": "How to get the original image quality in godot output screen?", "platform": "stackexchange", "value": -1.0, "timestamp": "1796668212"}
+{"keyword": "Why would a rebase create what appears to be duplicate commits", "platform": "stackexchange", "value": -8.0, "timestamp": "1796660630"}
+{"keyword": "The second command &quot;Using Namespace&quot; overrides the first", "platform": "stackexchange", "value": 3.0, "timestamp": "1796640945"}
+{"keyword": "Tools or proxies for sub-second live WebRTC session handoff across Kubernetes GPU nodes during Karpe", "platform": "stackexchange", "value": -2.0, "timestamp": "1796713360"}
+{"keyword": "Abstract Class Help C#", "platform": "stackexchange", "value": -7.0, "timestamp": "1796709017"}
+{"keyword": "Why does vsgGetIQScale() return NaN after vsgSetLevel() succeeds on a VSG60A?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796703765"}
+{"keyword": "After the user adjusts width of a resize element, how can I make that element return to being dynami", "platform": "stackexchange", "value": 1.0, "timestamp": "1796699626"}
+{"keyword": "Creating a Nesting Dictionary out of a CSV file", "platform": "stackexchange", "value": 1.0, "timestamp": "1796696410"}
+{"keyword": "I am unable to get this code, someone please explain me", "platform": "stackexchange", "value": -16.0, "timestamp": "1796702383"}
+{"keyword": "Why does my compile-time type-list Filter give nested lists instead of a flat list?", "platform": "stackexchange", "value": 4.0, "timestamp": "1796676760"}
+{"keyword": "What audio file should I use for this thing I am making? (Pickcode)", "platform": "stackexchange", "value": -5.0, "timestamp": "1796699449"}
+{"keyword": "I am not able to understand this code please explain in simple words", "platform": "stackexchange", "value": -14.0, "timestamp": "1796701552"}
+{"keyword": "How to include minutes with no readings when aggregating temperature data?", "platform": "stackexchange", "value": 2.0, "timestamp": "1796695849"}
+{"keyword": "I am working on a financial wellness web application. I am facing an issue with the Debt-to-Net-Wort", "platform": "stackexchange", "value": -15.0, "timestamp": "1796701157"}
+{"keyword": "p5.js Function with mouseOver() to make an image disappear when cursor moves onto image and reappear", "platform": "stackexchange", "value": -2.0, "timestamp": "1796697557"}
+{"keyword": "add new column in df2 with the number of occurences of each unique string in df1", "platform": "stackexchange", "value": 2.0, "timestamp": "1796662544"}
+{"keyword": "Bizarre issue with string Listbox returning indicies?", "platform": "stackexchange", "value": -7.0, "timestamp": "1796691791"}
+{"keyword": "Is there an opposite of the memmove function, treating overlap the other way?", "platform": "stackexchange", "value": 1.0, "timestamp": "1796682999"}
+{"keyword": "Does calling getAnalytics initialize the analytics system? (What other side effects might it have?)", "platform": "stackexchange", "value": 0.0, "timestamp": "1796660242"}
+{"keyword": "How can I get javascript to show a link instead of the code?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796684457"}
+{"keyword": "Blazor Server project fails to build after updating to SDK 11, RZ10012 Found markup element with une", "platform": "stackexchange", "value": 2.0, "timestamp": "1796682007"}
+{"keyword": "Where to get old versions of the gcc ARM toolchain (arm-none-eabi)?", "platform": "stackexchange", "value": -2.0, "timestamp": "1796683383"}
+{"keyword": "The Kernel crashed while executing code in the current cell from keras.applications.vgg16 import VGG", "platform": "stackexchange", "value": 1.0, "timestamp": "1796667818"}
+{"keyword": "Can&#39;t import .glb file in Vue.js project", "platform": "stackexchange", "value": 1.0, "timestamp": "1796679428"}
+{"keyword": "How can I initialize a patterned 2-dimensional array more simply?", "platform": "stackexchange", "value": 10.0, "timestamp": "1796561554"}
+{"keyword": "Emit line + point in the geometry shader", "platform": "stackexchange", "value": 0.0, "timestamp": "1796675922"}
+{"keyword": "Call a function for every img", "platform": "stackexchange", "value": 1.0, "timestamp": "1796611979"}
+{"keyword": "How to access an itertool.grouper inside a list comprehension?", "platform": "stackexchange", "value": 4.0, "timestamp": "1796647062"}
+{"keyword": "Google Apps Script - getting a cell value and setting another cell to that value", "platform": "stackexchange", "value": -3.0, "timestamp": "1796671763"}
+{"keyword": "power bi hiding columns not selected", "platform": "stackexchange", "value": -5.0, "timestamp": "1796667618"}
+{"keyword": "How to get the original image quality in godot output screen?", "platform": "stackexchange", "value": -1.0, "timestamp": "1796668212"}
+{"keyword": "Why would a rebase create what appears to be duplicate commits", "platform": "stackexchange", "value": -8.0, "timestamp": "1796660630"}
+{"keyword": "The second command &quot;Using Namespace&quot; overrides the first", "platform": "stackexchange", "value": 3.0, "timestamp": "1796640945"}
