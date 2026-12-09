@@ -6,19 +6,11 @@
   "matched_count": 200,
   "top_entities": [
     {
-      "name": "Seoul",
+      "name": "OpenAI",
       "count": 4
     },
     {
-      "name": "South Korea",
-      "count": 4
-    },
-    {
-      "name": "Python (programming language)",
-      "count": 4
-    },
-    {
-      "name": "Artificial intelligence",
+      "name": "Electric vehicle",
       "count": 4
     },
     {
@@ -26,7 +18,19 @@
       "count": 4
     },
     {
-      "name": "K-pop",
+      "name": "Artificial intelligence",
+      "count": 4
+    },
+    {
+      "name": "Python (programming language)",
+      "count": 4
+    },
+    {
+      "name": "South Korea",
+      "count": 4
+    },
+    {
+      "name": "Seoul",
       "count": 4
     },
     {
@@ -50,7 +54,7 @@
       "count": 4
     },
     {
-      "name": "Electric vehicle",
+      "name": "YouTube",
       "count": 4
     },
     {
@@ -58,11 +62,7 @@
       "count": 4
     },
     {
-      "name": "YouTube",
-      "count": 4
-    },
-    {
-      "name": "OpenAI",
+      "name": "K-pop",
       "count": 4
     },
     {
@@ -74,15 +74,15 @@
       "count": 2
     },
     {
-      "name": "man utd vs rb leipzig",
+      "name": "부총리",
       "count": 1
     },
     {
-      "name": "축구중계",
+      "name": "김광규",
       "count": 1
     },
     {
-      "name": "한준호",
+      "name": "삼성sds",
       "count": 1
     }
   ],
@@ -91,5 +91,5 @@
     "wikipedia": 60,
     "google": 30
   },
-  "generated_at": "2026-12-08T21:44:06.251240+00:00"
+  "generated_at": "2026-12-09T06:24:36.482872+00:00"
 }
