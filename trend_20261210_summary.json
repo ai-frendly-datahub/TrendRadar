@@ -6,7 +6,19 @@
   "matched_count": 200,
   "top_entities": [
     {
+      "name": "Climate change",
+      "count": 4
+    },
+    {
       "name": "OpenAI",
+      "count": 4
+    },
+    {
+      "name": "YouTube",
+      "count": 4
+    },
+    {
+      "name": "E-commerce",
       "count": 4
     },
     {
@@ -14,15 +26,7 @@
       "count": 4
     },
     {
-      "name": "Machine learning",
-      "count": 4
-    },
-    {
-      "name": "Artificial intelligence",
-      "count": 4
-    },
-    {
-      "name": "Python (programming language)",
+      "name": "Seoul",
       "count": 4
     },
     {
@@ -30,7 +34,19 @@
       "count": 4
     },
     {
-      "name": "Seoul",
+      "name": "Python (programming language)",
+      "count": 4
+    },
+    {
+      "name": "Artificial intelligence",
+      "count": 4
+    },
+    {
+      "name": "Machine learning",
+      "count": 4
+    },
+    {
+      "name": "K-pop",
       "count": 4
     },
     {
@@ -50,39 +66,23 @@
       "count": 4
     },
     {
-      "name": "Climate change",
-      "count": 4
-    },
-    {
-      "name": "YouTube",
-      "count": 4
-    },
-    {
-      "name": "E-commerce",
-      "count": 4
-    },
-    {
-      "name": "K-pop",
-      "count": 4
-    },
-    {
       "name": "무료중계",
       "count": 2
     },
     {
-      "name": "노동자",
+      "name": "새마을금고",
       "count": 1
     },
     {
-      "name": "김세의",
+      "name": "지수",
       "count": 1
     },
     {
-      "name": "온누리상품권",
+      "name": "거제경찰서",
       "count": 1
     },
     {
-      "name": "마라톤",
+      "name": "개인정보",
       "count": 1
     }
   ],
@@ -91,5 +91,5 @@
     "wikipedia": 60,
     "google": 30
   },
-  "generated_at": "2026-12-10T00:34:26.769086+00:00"
+  "generated_at": "2026-12-10T10:10:13.299829+00:00"
 }
