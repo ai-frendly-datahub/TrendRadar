@@ -28,3 +28,63 @@
 {"keyword": "Why does my Python OpenCV process hit a 4 GiB memory limit when reading 26 RTSP streams?", "platform": "stackexchange", "value": -2.0, "timestamp": "1796907356"}
 {"keyword": "GGIR not recognising directory for datadir", "platform": "stackexchange", "value": -2.0, "timestamp": "1796910675"}
 {"keyword": "IBM DataStage 11.3 to 11.7 Migration – Record Ordering Difference in Sort Stage (Chunk Column)", "platform": "stackexchange", "value": -5.0, "timestamp": "1796911759"}
+{"keyword": "Array struct member that has a length defined by another struct member?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796984131"}
+{"keyword": "Unable to install Pygame on macOS", "platform": "stackexchange", "value": -1.0, "timestamp": "1796986541"}
+{"keyword": "Query fails on union of 2 relationships because of generated default sorting", "platform": "stackexchange", "value": 2.0, "timestamp": "1796984688"}
+{"keyword": "Using old weights on a new model in PyTorch", "platform": "stackexchange", "value": -1.0, "timestamp": "1796983528"}
+{"keyword": "How to break down repeated if statements", "platform": "stackexchange", "value": -1.0, "timestamp": "1796977756"}
+{"keyword": "I have a set, how do I get the average of numbers close together but not every number in the list?", "platform": "stackexchange", "value": -3.0, "timestamp": "1796980102"}
+{"keyword": "Google Play Age Signals API returns -9 API_NOT_AVAILABLE when testing with Internal App Sharing", "platform": "stackexchange", "value": 1.0, "timestamp": "1796981948"}
+{"keyword": "Installing petsc4py in a python environment hangs at Installing Backend Dependencies", "platform": "stackexchange", "value": 1.0, "timestamp": "1796981502"}
+{"keyword": "Spyder won&#39;t launch anymore from anaconda-navigator after terminal update", "platform": "stackexchange", "value": -3.0, "timestamp": "1796977020"}
+{"keyword": "Why does Milvus report an empty expected metric when I set IP for both collection creation and searc", "platform": "stackexchange", "value": 3.0, "timestamp": "1796976176"}
+{"keyword": "How to pack and unpack a perl version string?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796979456"}
+{"keyword": "Why does an ARRAY default value cause “unsupported data type: 999” in PyMilvus?", "platform": "stackexchange", "value": 1.0, "timestamp": "1796978894"}
+{"keyword": "How do I round to the nearest hundred using the round() function?", "platform": "stackexchange", "value": 2.0, "timestamp": "1796951727"}
+{"keyword": "How to use different kernels in Spyder notebook?", "platform": "stackexchange", "value": 1.0, "timestamp": "1796977428"}
+{"keyword": "What are the best practices for building a full-stack web application using the MERN stack?", "platform": "stackexchange", "value": -5.0, "timestamp": "1796965486"}
+{"keyword": "Oracle Database 26ai Always Free DBMS_CRYPTO PLS-00302: component &#39;PBKDF2&#39; must be declared", "platform": "stackexchange", "value": -1.0, "timestamp": "1796971629"}
+{"keyword": "What are the difference between wcstok and wcsspn for scanning a sentence in C?", "platform": "stackexchange", "value": 2.0, "timestamp": "1796933061"}
+{"keyword": "Get the %1 of the terminal defrag . like ./myprogram -info", "platform": "stackexchange", "value": -3.0, "timestamp": "1796964866"}
+{"keyword": "Autodesk APS – IDW to PDF conversion pricing and token consumption", "platform": "stackexchange", "value": -5.0, "timestamp": "1796963463"}
+{"keyword": "HTML &lt;button&gt; oninput doesn&#39;t execute its function", "platform": "stackexchange", "value": -5.0, "timestamp": "1796941439"}
+{"keyword": "Enabling partial containment exception", "platform": "stackexchange", "value": -2.0, "timestamp": "1796935213"}
+{"keyword": "InteropServices.COMException 0xC0040007", "platform": "stackexchange", "value": 3.0, "timestamp": "1796903124"}
+{"keyword": "Unable to Login on Manjaro Linux", "platform": "stackexchange", "value": -7.0, "timestamp": "1796949549"}
+{"keyword": "Android Studio Rabbit 3 – Why is the Build Configuration Language selection missing?", "platform": "stackexchange", "value": -4.0, "timestamp": "1796930775"}
+{"keyword": "Stratified sampling for data where individual datapoints are weighted by strata", "platform": "stackexchange", "value": 6.0, "timestamp": "1796877440"}
+{"keyword": "JedisAccessControlException: NOPERM this user has no permissions to run the &#39;client&#39; command", "platform": "stackexchange", "value": 1.0, "timestamp": "1796943089"}
+{"keyword": "How to find a prefix in a variable name and check if defined?", "platform": "stackexchange", "value": -2.0, "timestamp": "1796916999"}
+{"keyword": "Reading YAML Properties in SQL", "platform": "stackexchange", "value": 2.0, "timestamp": "1796928945"}
+{"keyword": "Ansible regex_search() with substring fails when using multiline literal YAML", "platform": "stackexchange", "value": 3.0, "timestamp": "1796897549"}
+{"keyword": "Does #pragma pack(push, 1) cause undefined behavior or performance issues on ARM64 in C?", "platform": "stackexchange", "value": 6.0, "timestamp": "1796848517"}
+{"keyword": "Array struct member that has a length defined by another struct member?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796984131"}
+{"keyword": "Unable to install Pygame on macOS", "platform": "stackexchange", "value": -1.0, "timestamp": "1796986541"}
+{"keyword": "Query fails on union of 2 relationships because of generated default sorting", "platform": "stackexchange", "value": 2.0, "timestamp": "1796984688"}
+{"keyword": "Using old weights on a new model in PyTorch", "platform": "stackexchange", "value": -1.0, "timestamp": "1796983528"}
+{"keyword": "How to break down repeated if statements", "platform": "stackexchange", "value": -1.0, "timestamp": "1796977756"}
+{"keyword": "I have a set, how do I get the average of numbers close together but not every number in the list?", "platform": "stackexchange", "value": -3.0, "timestamp": "1796980102"}
+{"keyword": "Google Play Age Signals API returns -9 API_NOT_AVAILABLE when testing with Internal App Sharing", "platform": "stackexchange", "value": 1.0, "timestamp": "1796981948"}
+{"keyword": "Installing petsc4py in a python environment hangs at Installing Backend Dependencies", "platform": "stackexchange", "value": 1.0, "timestamp": "1796981502"}
+{"keyword": "Spyder won&#39;t launch anymore from anaconda-navigator after terminal update", "platform": "stackexchange", "value": -3.0, "timestamp": "1796977020"}
+{"keyword": "Why does Milvus report an empty expected metric when I set IP for both collection creation and searc", "platform": "stackexchange", "value": 3.0, "timestamp": "1796976176"}
+{"keyword": "How to pack and unpack a perl version string?", "platform": "stackexchange", "value": 0.0, "timestamp": "1796979456"}
+{"keyword": "Why does an ARRAY default value cause “unsupported data type: 999” in PyMilvus?", "platform": "stackexchange", "value": 1.0, "timestamp": "1796978894"}
+{"keyword": "How do I round to the nearest hundred using the round() function?", "platform": "stackexchange", "value": 2.0, "timestamp": "1796951727"}
+{"keyword": "How to use different kernels in Spyder notebook?", "platform": "stackexchange", "value": 1.0, "timestamp": "1796977428"}
+{"keyword": "What are the best practices for building a full-stack web application using the MERN stack?", "platform": "stackexchange", "value": -5.0, "timestamp": "1796965486"}
+{"keyword": "Oracle Database 26ai Always Free DBMS_CRYPTO PLS-00302: component &#39;PBKDF2&#39; must be declared", "platform": "stackexchange", "value": -1.0, "timestamp": "1796971629"}
+{"keyword": "What are the difference between wcstok and wcsspn for scanning a sentence in C?", "platform": "stackexchange", "value": 2.0, "timestamp": "1796933061"}
+{"keyword": "Get the %1 of the terminal defrag . like ./myprogram -info", "platform": "stackexchange", "value": -3.0, "timestamp": "1796964866"}
+{"keyword": "Autodesk APS – IDW to PDF conversion pricing and token consumption", "platform": "stackexchange", "value": -5.0, "timestamp": "1796963463"}
+{"keyword": "HTML &lt;button&gt; oninput doesn&#39;t execute its function", "platform": "stackexchange", "value": -5.0, "timestamp": "1796941439"}
+{"keyword": "Enabling partial containment exception", "platform": "stackexchange", "value": -2.0, "timestamp": "1796935213"}
+{"keyword": "InteropServices.COMException 0xC0040007", "platform": "stackexchange", "value": 3.0, "timestamp": "1796903124"}
+{"keyword": "Unable to Login on Manjaro Linux", "platform": "stackexchange", "value": -7.0, "timestamp": "1796949549"}
+{"keyword": "Android Studio Rabbit 3 – Why is the Build Configuration Language selection missing?", "platform": "stackexchange", "value": -4.0, "timestamp": "1796930775"}
+{"keyword": "Stratified sampling for data where individual datapoints are weighted by strata", "platform": "stackexchange", "value": 6.0, "timestamp": "1796877440"}
+{"keyword": "JedisAccessControlException: NOPERM this user has no permissions to run the &#39;client&#39; command", "platform": "stackexchange", "value": 1.0, "timestamp": "1796943089"}
+{"keyword": "How to find a prefix in a variable name and check if defined?", "platform": "stackexchange", "value": -2.0, "timestamp": "1796916999"}
+{"keyword": "Reading YAML Properties in SQL", "platform": "stackexchange", "value": 2.0, "timestamp": "1796928945"}
+{"keyword": "Ansible regex_search() with substring fails when using multiline literal YAML", "platform": "stackexchange", "value": 3.0, "timestamp": "1796897549"}
+{"keyword": "Does #pragma pack(push, 1) cause undefined behavior or performance issues on ARM64 in C?", "platform": "stackexchange", "value": 6.0, "timestamp": "1796848517"}
