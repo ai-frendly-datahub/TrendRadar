@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:02:07.735538+00:00",
+  "generated_at": "2026-12-11T11:24:06.797685+00:00",
   "target_date": "2026-12-11",
   "repo": "TrendRadar",
   "summary": {
@@ -18,8 +18,8 @@
     "attention_signal_count": 200,
     "conversion_proxy_signal_count": 0,
     "community_signal_count": 0,
-    "fresh_signal_count": 21,
-    "stale_signal_count": 179,
+    "fresh_signal_count": 45,
+    "stale_signal_count": 155,
     "undated_signal_count": 0,
     "distinct_signal_channel_count": 3,
     "distinct_keyword_pack_event_count": 5,
@@ -88,7 +88,7 @@
       "has_attention_signal": true,
       "has_conversion_proxy": false,
       "has_community_signal": false,
-      "attention_signal_count": 50,
+      "attention_signal_count": 60,
       "conversion_proxy_signal_count": 0,
       "community_signal_count": 0,
       "latest_signal_date": "2026-12-10"
@@ -115,7 +115,7 @@
       "has_attention_signal": true,
       "has_conversion_proxy": false,
       "has_community_signal": false,
-      "attention_signal_count": 120,
+      "attention_signal_count": 110,
       "conversion_proxy_signal_count": 0,
       "community_signal_count": 0,
       "latest_signal_date": "2026-12-11"
@@ -405,6 +405,38 @@
     },
     {
       "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:u-582a506896a6:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword_pack_version": "2026.10",
+      "taxonomy": {
+        "vertical": "public_trending",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "public_trending",
+      "taxonomy_intent": "public_attention",
+      "keyword": "왕즈이",
+      "channel": "google_trending",
+      "source": "google_trending",
+      "signal_date": "2026-12-11",
+      "raw_value": 2000.0,
+      "normalized_value": 10.0,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 0,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 10.0,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
       "signal_key": "attention_signal:google-trends-rss:google-trending:u-dab56586734e:2026-12-11",
       "keyword_set_name": "Google Trends RSS",
       "keyword_pack_version": "2026.10",
@@ -437,6 +469,166 @@
     },
     {
       "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:u-3cd416cea9ca:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword_pack_version": "2026.10",
+      "taxonomy": {
+        "vertical": "public_trending",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "public_trending",
+      "taxonomy_intent": "public_attention",
+      "keyword": "제임스 네일",
+      "channel": "google_trending",
+      "source": "google_trending",
+      "signal_date": "2026-12-11",
+      "raw_value": 1000.0,
+      "normalized_value": 5.0,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 0,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 5.0,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:sk-kcc:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword_pack_version": "2026.10",
+      "taxonomy": {
+        "vertical": "public_trending",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "public_trending",
+      "taxonomy_intent": "public_attention",
+      "keyword": "서울 sk 대 부산 kcc",
+      "channel": "google_trending",
+      "source": "google_trending",
+      "signal_date": "2026-12-11",
+      "raw_value": 1000.0,
+      "normalized_value": 5.0,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 0,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 5.0,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:u-fd0ed3b2333c:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword_pack_version": "2026.10",
+      "taxonomy": {
+        "vertical": "public_trending",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "public_trending",
+      "taxonomy_intent": "public_attention",
+      "keyword": "약수역",
+      "channel": "google_trending",
+      "source": "google_trending",
+      "signal_date": "2026-12-11",
+      "raw_value": 500.0,
+      "normalized_value": 2.5,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 0,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 2.5,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:u-d13c29023f16:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword_pack_version": "2026.10",
+      "taxonomy": {
+        "vertical": "public_trending",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "public_trending",
+      "taxonomy_intent": "public_attention",
+      "keyword": "삼성 갤럭시 폴드",
+      "channel": "google_trending",
+      "source": "google_trending",
+      "signal_date": "2026-12-11",
+      "raw_value": 500.0,
+      "normalized_value": 2.5,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 0,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 2.5,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:u-e0ebcbbfb999:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword_pack_version": "2026.10",
+      "taxonomy": {
+        "vertical": "public_trending",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "public_trending",
+      "taxonomy_intent": "public_attention",
+      "keyword": "박상원",
+      "channel": "google_trending",
+      "source": "google_trending",
+      "signal_date": "2026-12-11",
+      "raw_value": 500.0,
+      "normalized_value": 2.5,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 0,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 2.5,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
       "signal_key": "attention_signal:google-trends-rss:google-trending:u-3a63017f0247:2026-12-11",
       "keyword_set_name": "Google Trends RSS",
       "keyword_pack_version": "2026.10",
@@ -460,6 +652,38 @@
       "community": null,
       "signal_value": null,
       "attention_score": 2.5,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:u-2a2ec06cef20:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword_pack_version": "2026.10",
+      "taxonomy": {
+        "vertical": "public_trending",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "public_trending",
+      "taxonomy_intent": "public_attention",
+      "keyword": "천천히 강렬하게",
+      "channel": "google_trending",
+      "source": "google_trending",
+      "signal_date": "2026-12-11",
+      "raw_value": 200.0,
+      "normalized_value": 1.0,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 0,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 1.0,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -597,6 +821,38 @@
     },
     {
       "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:birkenstock:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword_pack_version": "2026.10",
+      "taxonomy": {
+        "vertical": "public_trending",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "public_trending",
+      "taxonomy_intent": "public_attention",
+      "keyword": "birkenstock",
+      "channel": "google_trending",
+      "source": "google_trending",
+      "signal_date": "2026-12-11",
+      "raw_value": 200.0,
+      "normalized_value": 1.0,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 0,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 1.0,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
       "signal_key": "attention_signal:google-trends-rss:google-trending:u-13004dd15515:2026-12-11",
       "keyword_set_name": "Google Trends RSS",
       "keyword_pack_version": "2026.10",
@@ -661,6 +917,166 @@
     },
     {
       "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:u-67e31348c484:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword_pack_version": "2026.10",
+      "taxonomy": {
+        "vertical": "public_trending",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "public_trending",
+      "taxonomy_intent": "public_attention",
+      "keyword": "경찰청",
+      "channel": "google_trending",
+      "source": "google_trending",
+      "signal_date": "2026-12-11",
+      "raw_value": 100.0,
+      "normalized_value": 0.5,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 0,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 0.5,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:u-495caed1efac:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword_pack_version": "2026.10",
+      "taxonomy": {
+        "vertical": "public_trending",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "public_trending",
+      "taxonomy_intent": "public_attention",
+      "keyword": "경기남부경찰청",
+      "channel": "google_trending",
+      "source": "google_trending",
+      "signal_date": "2026-12-11",
+      "raw_value": 100.0,
+      "normalized_value": 0.5,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 0,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 0.5,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:youtube:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword_pack_version": "2026.04",
+      "taxonomy": {
+        "vertical": "reference_attention",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "reference_attention",
+      "taxonomy_intent": "public_attention",
+      "keyword": "YouTube",
+      "channel": "wikipedia",
+      "source": "wikipedia",
+      "signal_date": "2026-12-10",
+      "raw_value": 36319.0,
+      "normalized_value": 100.0,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 1,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 100.0,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:artificial-intelligence:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword_pack_version": "2026.04",
+      "taxonomy": {
+        "vertical": "reference_attention",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "reference_attention",
+      "taxonomy_intent": "public_attention",
+      "keyword": "Artificial intelligence",
+      "channel": "wikipedia",
+      "source": "wikipedia",
+      "signal_date": "2026-12-10",
+      "raw_value": 14294.0,
+      "normalized_value": 39.357,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 1,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 39.357,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:openai:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword_pack_version": "2026.04",
+      "taxonomy": {
+        "vertical": "reference_attention",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "reference_attention",
+      "taxonomy_intent": "public_attention",
+      "keyword": "OpenAI",
+      "channel": "wikipedia",
+      "source": "wikipedia",
+      "signal_date": "2026-12-10",
+      "raw_value": 8030.0,
+      "normalized_value": 22.11,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 1,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 22.11,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
       "signal_key": "attention_signal:wikipedia:wikipedia:world-wide-web:2026-12-10",
       "keyword_set_name": "Wikipedia 참조 관심 트렌드",
       "keyword_pack_version": "2026.04",
@@ -675,7 +1091,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-10",
       "raw_value": 5316.0,
-      "normalized_value": 14.895,
+      "normalized_value": 14.637,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 1,
@@ -683,7 +1099,71 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 14.895,
+      "attention_score": 14.637,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:netflix:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword_pack_version": "2026.04",
+      "taxonomy": {
+        "vertical": "reference_attention",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "reference_attention",
+      "taxonomy_intent": "public_attention",
+      "keyword": "Netflix",
+      "channel": "wikipedia",
+      "source": "wikipedia",
+      "signal_date": "2026-12-10",
+      "raw_value": 5097.0,
+      "normalized_value": 14.034,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 1,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 14.034,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:south-korea:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword_pack_version": "2026.04",
+      "taxonomy": {
+        "vertical": "reference_attention",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "reference_attention",
+      "taxonomy_intent": "public_attention",
+      "keyword": "South Korea",
+      "channel": "wikipedia",
+      "source": "wikipedia",
+      "signal_date": "2026-12-10",
+      "raw_value": 5095.0,
+      "normalized_value": 14.028,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 1,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 14.028,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -725,6 +1205,166 @@
     },
     {
       "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:bitcoin:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword_pack_version": "2026.04",
+      "taxonomy": {
+        "vertical": "reference_attention",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "reference_attention",
+      "taxonomy_intent": "public_attention",
+      "keyword": "Bitcoin",
+      "channel": "wikipedia",
+      "source": "wikipedia",
+      "signal_date": "2026-12-10",
+      "raw_value": 4295.0,
+      "normalized_value": 11.826,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 1,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 11.826,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:python-programming-language:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword_pack_version": "2026.04",
+      "taxonomy": {
+        "vertical": "reference_attention",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "reference_attention",
+      "taxonomy_intent": "public_attention",
+      "keyword": "Python (programming language)",
+      "channel": "wikipedia",
+      "source": "wikipedia",
+      "signal_date": "2026-12-10",
+      "raw_value": 3828.0,
+      "normalized_value": 10.54,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 1,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 10.54,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:samsung:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword_pack_version": "2026.04",
+      "taxonomy": {
+        "vertical": "reference_attention",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "reference_attention",
+      "taxonomy_intent": "public_attention",
+      "keyword": "Samsung",
+      "channel": "wikipedia",
+      "source": "wikipedia",
+      "signal_date": "2026-12-10",
+      "raw_value": 2552.0,
+      "normalized_value": 7.027,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 1,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 7.027,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:climate-change:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword_pack_version": "2026.04",
+      "taxonomy": {
+        "vertical": "reference_attention",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "reference_attention",
+      "taxonomy_intent": "public_attention",
+      "keyword": "Climate change",
+      "channel": "wikipedia",
+      "source": "wikipedia",
+      "signal_date": "2026-12-10",
+      "raw_value": 2068.0,
+      "normalized_value": 5.694,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 1,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 5.694,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:seoul:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword_pack_version": "2026.04",
+      "taxonomy": {
+        "vertical": "reference_attention",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "reference_attention",
+      "taxonomy_intent": "public_attention",
+      "keyword": "Seoul",
+      "channel": "wikipedia",
+      "source": "wikipedia",
+      "signal_date": "2026-12-10",
+      "raw_value": 2007.0,
+      "normalized_value": 5.526,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 1,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 5.526,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
       "signal_key": "attention_signal:google-trends-rss:google-trending:u-d629d0b2e0b7:2026-12-10",
       "keyword_set_name": "Google Trends RSS",
       "keyword_pack_version": "2026.10",
@@ -748,6 +1388,70 @@
       "community": null,
       "signal_value": null,
       "attention_score": 10.0,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:machine-learning:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword_pack_version": "2026.04",
+      "taxonomy": {
+        "vertical": "reference_attention",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "reference_attention",
+      "taxonomy_intent": "public_attention",
+      "keyword": "Machine learning",
+      "channel": "wikipedia",
+      "source": "wikipedia",
+      "signal_date": "2026-12-10",
+      "raw_value": 1727.0,
+      "normalized_value": 4.755,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 1,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 4.755,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:k-pop:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword_pack_version": "2026.04",
+      "taxonomy": {
+        "vertical": "reference_attention",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "reference_attention",
+      "taxonomy_intent": "public_attention",
+      "keyword": "K-pop",
+      "channel": "wikipedia",
+      "source": "wikipedia",
+      "signal_date": "2026-12-10",
+      "raw_value": 1101.0,
+      "normalized_value": 3.031,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 1,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 3.031,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -821,6 +1525,38 @@
     },
     {
       "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:e-commerce:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword_pack_version": "2026.04",
+      "taxonomy": {
+        "vertical": "reference_attention",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "reference_attention",
+      "taxonomy_intent": "public_attention",
+      "keyword": "E-commerce",
+      "channel": "wikipedia",
+      "source": "wikipedia",
+      "signal_date": "2026-12-10",
+      "raw_value": 634.0,
+      "normalized_value": 1.746,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 1,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 1.746,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
       "signal_key": "attention_signal:google-trends-rss:google-trending:u-4fada90c5ef1:2026-12-10",
       "keyword_set_name": "Google Trends RSS",
       "keyword_pack_version": "2026.10",
@@ -844,6 +1580,38 @@
       "community": null,
       "signal_value": null,
       "attention_score": 2.5,
+      "conversion_proxy_score": null,
+      "community_score": null,
+      "required_field_gaps": [
+        "source_url"
+      ],
+      "observation_count": 1
+    },
+    {
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:electric-vehicle:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword_pack_version": "2026.04",
+      "taxonomy": {
+        "vertical": "reference_attention",
+        "intent": "public_attention"
+      },
+      "taxonomy_vertical": "reference_attention",
+      "taxonomy_intent": "public_attention",
+      "keyword": "Electric vehicle",
+      "channel": "wikipedia",
+      "source": "wikipedia",
+      "signal_date": "2026-12-10",
+      "raw_value": 406.0,
+      "normalized_value": 1.118,
+      "score_axis": "attention",
+      "freshness_sla_days": 1,
+      "age_days": 1,
+      "freshness_status": "fresh",
+      "proxy_type": null,
+      "community": null,
+      "signal_value": null,
+      "attention_score": 1.118,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -1667,7 +2435,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-08",
       "raw_value": 34296.0,
-      "normalized_value": 96.091,
+      "normalized_value": 94.43,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 3,
@@ -1675,7 +2443,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 96.091,
+      "attention_score": 94.43,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -1763,7 +2531,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-08",
       "raw_value": 15074.0,
-      "normalized_value": 42.235,
+      "normalized_value": 41.504,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 3,
@@ -1771,7 +2539,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 42.235,
+      "attention_score": 41.504,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -1795,7 +2563,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-08",
       "raw_value": 6694.0,
-      "normalized_value": 18.755,
+      "normalized_value": 18.431,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 3,
@@ -1803,7 +2571,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 18.755,
+      "attention_score": 18.431,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -1827,7 +2595,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-08",
       "raw_value": 5544.0,
-      "normalized_value": 15.533,
+      "normalized_value": 15.265,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 3,
@@ -1835,7 +2603,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 15.533,
+      "attention_score": 15.265,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -1859,7 +2627,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-08",
       "raw_value": 5308.0,
-      "normalized_value": 14.872,
+      "normalized_value": 14.615,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 3,
@@ -1867,7 +2635,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 14.872,
+      "attention_score": 14.615,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -1891,7 +2659,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-08",
       "raw_value": 5131.0,
-      "normalized_value": 14.376,
+      "normalized_value": 14.128,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 3,
@@ -1899,7 +2667,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 14.376,
+      "attention_score": 14.128,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -1987,7 +2755,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-08",
       "raw_value": 4504.0,
-      "normalized_value": 12.619,
+      "normalized_value": 12.401,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 3,
@@ -1995,7 +2763,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 12.619,
+      "attention_score": 12.401,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -2019,7 +2787,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-08",
       "raw_value": 4205.0,
-      "normalized_value": 11.782,
+      "normalized_value": 11.578,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 3,
@@ -2027,7 +2795,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 11.782,
+      "attention_score": 11.578,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -2051,7 +2819,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-08",
       "raw_value": 2402.0,
-      "normalized_value": 6.73,
+      "normalized_value": 6.614,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 3,
@@ -2059,7 +2827,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 6.73,
+      "attention_score": 6.614,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -2083,7 +2851,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-08",
       "raw_value": 2072.0,
-      "normalized_value": 5.805,
+      "normalized_value": 5.705,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 3,
@@ -2091,7 +2859,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 5.805,
+      "attention_score": 5.705,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -2147,7 +2915,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-08",
       "raw_value": 1796.0,
-      "normalized_value": 5.032,
+      "normalized_value": 4.945,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 3,
@@ -2155,7 +2923,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 5.032,
+      "attention_score": 4.945,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -2179,7 +2947,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-08",
       "raw_value": 1747.0,
-      "normalized_value": 4.895,
+      "normalized_value": 4.81,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 3,
@@ -2187,7 +2955,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 4.895,
+      "attention_score": 4.81,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -2211,7 +2979,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-08",
       "raw_value": 1157.0,
-      "normalized_value": 3.242,
+      "normalized_value": 3.186,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 3,
@@ -2219,7 +2987,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 3.242,
+      "attention_score": 3.186,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -2307,7 +3075,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-08",
       "raw_value": 673.0,
-      "normalized_value": 1.886,
+      "normalized_value": 1.853,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 3,
@@ -2315,7 +3083,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 1.886,
+      "attention_score": 1.853,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -2403,7 +3171,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-08",
       "raw_value": 348.0,
-      "normalized_value": 0.975,
+      "normalized_value": 0.958,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 3,
@@ -2411,7 +3179,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 0.975,
+      "attention_score": 0.958,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -2787,7 +3555,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-07",
       "raw_value": 35691.0,
-      "normalized_value": 100.0,
+      "normalized_value": 98.271,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 4,
@@ -2795,7 +3563,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 100.0,
+      "attention_score": 98.271,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -2819,7 +3587,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-07",
       "raw_value": 13906.0,
-      "normalized_value": 38.962,
+      "normalized_value": 38.288,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 4,
@@ -2827,7 +3595,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 38.962,
+      "attention_score": 38.288,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -2851,7 +3619,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-07",
       "raw_value": 7104.0,
-      "normalized_value": 19.904,
+      "normalized_value": 19.56,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 4,
@@ -2859,7 +3627,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 19.904,
+      "attention_score": 19.56,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -2883,7 +3651,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-07",
       "raw_value": 5530.0,
-      "normalized_value": 15.494,
+      "normalized_value": 15.226,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 4,
@@ -2891,7 +3659,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 15.494,
+      "attention_score": 15.226,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -2915,7 +3683,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-07",
       "raw_value": 5428.0,
-      "normalized_value": 15.208,
+      "normalized_value": 14.945,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 4,
@@ -2923,7 +3691,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 15.208,
+      "attention_score": 14.945,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -2979,7 +3747,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-07",
       "raw_value": 4952.0,
-      "normalized_value": 13.875,
+      "normalized_value": 13.635,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 4,
@@ -2987,7 +3755,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 13.875,
+      "attention_score": 13.635,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -3011,7 +3779,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-07",
       "raw_value": 4860.0,
-      "normalized_value": 13.617,
+      "normalized_value": 13.381,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 4,
@@ -3019,7 +3787,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 13.617,
+      "attention_score": 13.381,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -3043,7 +3811,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-07",
       "raw_value": 4021.0,
-      "normalized_value": 11.266,
+      "normalized_value": 11.071,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 4,
@@ -3051,7 +3819,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 11.266,
+      "attention_score": 11.071,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -3075,7 +3843,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-07",
       "raw_value": 2087.0,
-      "normalized_value": 5.847,
+      "normalized_value": 5.746,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 4,
@@ -3083,7 +3851,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 5.847,
+      "attention_score": 5.746,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -3107,7 +3875,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-07",
       "raw_value": 2034.0,
-      "normalized_value": 5.699,
+      "normalized_value": 5.6,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 4,
@@ -3115,7 +3883,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 5.699,
+      "attention_score": 5.6,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -3235,7 +4003,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-07",
       "raw_value": 1732.0,
-      "normalized_value": 4.853,
+      "normalized_value": 4.769,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 4,
@@ -3243,7 +4011,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 4.853,
+      "attention_score": 4.769,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -3267,7 +4035,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-07",
       "raw_value": 1615.0,
-      "normalized_value": 4.525,
+      "normalized_value": 4.447,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 4,
@@ -3275,7 +4043,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 4.525,
+      "attention_score": 4.447,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -3299,7 +4067,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-07",
       "raw_value": 1131.0,
-      "normalized_value": 3.169,
+      "normalized_value": 3.114,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 4,
@@ -3307,7 +4075,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 3.169,
+      "attention_score": 3.114,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -3427,7 +4195,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-07",
       "raw_value": 692.0,
-      "normalized_value": 1.939,
+      "normalized_value": 1.905,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 4,
@@ -3435,7 +4203,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 1.939,
+      "attention_score": 1.905,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -3587,7 +4355,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-07",
       "raw_value": 363.0,
-      "normalized_value": 1.017,
+      "normalized_value": 0.999,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 4,
@@ -3595,7 +4363,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 1.017,
+      "attention_score": 0.999,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -3907,7 +4675,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-06",
       "raw_value": 33620.0,
-      "normalized_value": 94.197,
+      "normalized_value": 92.569,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -3915,7 +4683,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 94.197,
+      "attention_score": 92.569,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -3971,7 +4739,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-06",
       "raw_value": 11281.0,
-      "normalized_value": 31.607,
+      "normalized_value": 31.061,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -3979,7 +4747,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 31.607,
+      "attention_score": 31.061,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -4035,7 +4803,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-06",
       "raw_value": 5910.0,
-      "normalized_value": 16.559,
+      "normalized_value": 16.272,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -4043,7 +4811,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 16.559,
+      "attention_score": 16.272,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -4067,7 +4835,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-06",
       "raw_value": 5803.0,
-      "normalized_value": 16.259,
+      "normalized_value": 15.978,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -4075,7 +4843,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 16.259,
+      "attention_score": 15.978,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -4099,7 +4867,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-06",
       "raw_value": 5695.0,
-      "normalized_value": 15.956,
+      "normalized_value": 15.68,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -4107,7 +4875,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 15.956,
+      "attention_score": 15.68,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -4131,7 +4899,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-06",
       "raw_value": 4891.0,
-      "normalized_value": 13.704,
+      "normalized_value": 13.467,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -4139,7 +4907,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 13.704,
+      "attention_score": 13.467,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -4163,7 +4931,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-06",
       "raw_value": 4184.0,
-      "normalized_value": 11.723,
+      "normalized_value": 11.52,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -4171,7 +4939,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 11.723,
+      "attention_score": 11.52,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -4195,7 +4963,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-06",
       "raw_value": 2587.0,
-      "normalized_value": 7.248,
+      "normalized_value": 7.123,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -4203,7 +4971,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 7.248,
+      "attention_score": 7.123,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -4227,7 +4995,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-06",
       "raw_value": 2177.0,
-      "normalized_value": 6.1,
+      "normalized_value": 5.994,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -4235,7 +5003,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 6.1,
+      "attention_score": 5.994,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -4387,7 +5155,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-06",
       "raw_value": 1649.0,
-      "normalized_value": 4.62,
+      "normalized_value": 4.54,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -4395,7 +5163,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 4.62,
+      "attention_score": 4.54,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -4419,7 +5187,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-06",
       "raw_value": 1470.0,
-      "normalized_value": 4.119,
+      "normalized_value": 4.047,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -4427,7 +5195,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 4.119,
+      "attention_score": 4.047,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -4451,7 +5219,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-06",
       "raw_value": 1349.0,
-      "normalized_value": 3.78,
+      "normalized_value": 3.714,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -4459,7 +5227,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 3.78,
+      "attention_score": 3.714,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -4483,7 +5251,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-06",
       "raw_value": 1097.0,
-      "normalized_value": 3.074,
+      "normalized_value": 3.02,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -4491,7 +5259,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 3.074,
+      "attention_score": 3.02,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -4611,7 +5379,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-06",
       "raw_value": 543.0,
-      "normalized_value": 1.521,
+      "normalized_value": 1.495,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -4619,7 +5387,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 1.521,
+      "attention_score": 1.495,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -4707,7 +5475,7 @@
       "source": "wikipedia",
       "signal_date": "2026-12-06",
       "raw_value": 404.0,
-      "normalized_value": 1.132,
+      "normalized_value": 1.112,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -4715,7 +5483,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 1.132,
+      "attention_score": 1.112,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5013,20 +5781,20 @@
     },
     {
       "event_model": "attention_signal",
-      "signal_key": "attention_signal:u-72392a542b53:google:u-47cf8dd0ee8c:2026-12-06",
-      "keyword_set_name": "인물 검색 트렌드",
+      "signal_key": "attention_signal:k-pop:google:u-7cfde84b1889:2026-12-06",
+      "keyword_set_name": "K-POP 트렌드",
       "keyword_pack_version": "2026.04",
       "taxonomy": {
-        "vertical": "people",
-        "intent": "public_attention"
+        "vertical": "entertainment",
+        "intent": "fan_attention"
       },
-      "taxonomy_vertical": "people",
-      "taxonomy_intent": "public_attention",
-      "keyword": "유튜버",
+      "taxonomy_vertical": "entertainment",
+      "taxonomy_intent": "fan_attention",
+      "keyword": "아이돌",
       "channel": "google",
       "source": "google",
       "signal_date": "2026-12-06",
-      "raw_value": 68.0,
+      "raw_value": 75.0,
       "normalized_value": 100.0,
       "score_axis": "attention",
       "freshness_sla_days": 1,
@@ -5045,21 +5813,21 @@
     },
     {
       "event_model": "attention_signal",
-      "signal_key": "attention_signal:k-pop:google:u-7cfde84b1889:2026-12-06",
-      "keyword_set_name": "K-POP 트렌드",
+      "signal_key": "attention_signal:u-72392a542b53:google:u-47cf8dd0ee8c:2026-12-06",
+      "keyword_set_name": "인물 검색 트렌드",
       "keyword_pack_version": "2026.04",
       "taxonomy": {
-        "vertical": "entertainment",
-        "intent": "fan_attention"
+        "vertical": "people",
+        "intent": "public_attention"
       },
-      "taxonomy_vertical": "entertainment",
-      "taxonomy_intent": "fan_attention",
-      "keyword": "아이돌",
+      "taxonomy_vertical": "people",
+      "taxonomy_intent": "public_attention",
+      "keyword": "유튜버",
       "channel": "google",
       "source": "google",
       "signal_date": "2026-12-06",
-      "raw_value": 67.0,
-      "normalized_value": 98.529,
+      "raw_value": 68.0,
+      "normalized_value": 90.667,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5067,7 +5835,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 98.529,
+      "attention_score": 90.667,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5091,7 +5859,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 59.0,
-      "normalized_value": 86.765,
+      "normalized_value": 78.667,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5099,7 +5867,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 86.765,
+      "attention_score": 78.667,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5122,8 +5890,8 @@
       "channel": "google",
       "source": "google",
       "signal_date": "2026-12-06",
-      "raw_value": 51.0,
-      "normalized_value": 75.0,
+      "raw_value": 52.0,
+      "normalized_value": 69.333,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5131,7 +5899,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 75.0,
+      "attention_score": 69.333,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5155,7 +5923,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 22.0,
-      "normalized_value": 32.353,
+      "normalized_value": 29.333,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5163,7 +5931,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 32.353,
+      "attention_score": 29.333,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5186,8 +5954,8 @@
       "channel": "google",
       "source": "google",
       "signal_date": "2026-12-06",
-      "raw_value": 22.0,
-      "normalized_value": 32.353,
+      "raw_value": 21.0,
+      "normalized_value": 28.0,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5195,7 +5963,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 32.353,
+      "attention_score": 28.0,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5219,7 +5987,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 21.0,
-      "normalized_value": 30.882,
+      "normalized_value": 28.0,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5227,7 +5995,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 30.882,
+      "attention_score": 28.0,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5250,8 +6018,8 @@
       "channel": "google",
       "source": "google",
       "signal_date": "2026-12-06",
-      "raw_value": 15.0,
-      "normalized_value": 22.059,
+      "raw_value": 14.0,
+      "normalized_value": 18.667,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5259,7 +6027,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 22.059,
+      "attention_score": 18.667,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5283,7 +6051,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 14.0,
-      "normalized_value": 20.588,
+      "normalized_value": 18.667,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5291,7 +6059,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 20.588,
+      "attention_score": 18.667,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5315,7 +6083,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 12.0,
-      "normalized_value": 17.647,
+      "normalized_value": 16.0,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5323,7 +6091,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 17.647,
+      "attention_score": 16.0,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5347,7 +6115,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 11.0,
-      "normalized_value": 16.176,
+      "normalized_value": 14.667,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5355,7 +6123,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 16.176,
+      "attention_score": 14.667,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5378,8 +6146,8 @@
       "channel": "google",
       "source": "google",
       "signal_date": "2026-12-06",
-      "raw_value": 8.0,
-      "normalized_value": 11.765,
+      "raw_value": 9.0,
+      "normalized_value": 12.0,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5387,7 +6155,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 11.765,
+      "attention_score": 12.0,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5411,7 +6179,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 6.0,
-      "normalized_value": 8.824,
+      "normalized_value": 8.0,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5419,7 +6187,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 8.824,
+      "attention_score": 8.0,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5443,7 +6211,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 5.0,
-      "normalized_value": 7.353,
+      "normalized_value": 6.667,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5451,7 +6219,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 7.353,
+      "attention_score": 6.667,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5475,7 +6243,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 4.0,
-      "normalized_value": 5.882,
+      "normalized_value": 5.333,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5483,7 +6251,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 5.882,
+      "attention_score": 5.333,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5507,7 +6275,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 4.0,
-      "normalized_value": 5.882,
+      "normalized_value": 5.333,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5515,7 +6283,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 5.882,
+      "attention_score": 5.333,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5539,7 +6307,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 2.0,
-      "normalized_value": 2.941,
+      "normalized_value": 2.667,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5547,7 +6315,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 2.941,
+      "attention_score": 2.667,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5571,7 +6339,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 2.0,
-      "normalized_value": 2.941,
+      "normalized_value": 2.667,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5579,7 +6347,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 2.941,
+      "attention_score": 2.667,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5603,7 +6371,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 2.0,
-      "normalized_value": 2.941,
+      "normalized_value": 2.667,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5611,7 +6379,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 2.941,
+      "attention_score": 2.667,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5635,7 +6403,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 2.0,
-      "normalized_value": 2.941,
+      "normalized_value": 2.667,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5643,7 +6411,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 2.941,
+      "attention_score": 2.667,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5667,7 +6435,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 1.0,
-      "normalized_value": 1.471,
+      "normalized_value": 1.333,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5675,7 +6443,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 1.471,
+      "attention_score": 1.333,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5699,7 +6467,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 1.0,
-      "normalized_value": 1.471,
+      "normalized_value": 1.333,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5707,7 +6475,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 1.471,
+      "attention_score": 1.333,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5731,7 +6499,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 1.0,
-      "normalized_value": 1.471,
+      "normalized_value": 1.333,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5739,7 +6507,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 1.471,
+      "attention_score": 1.333,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5763,7 +6531,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 1.0,
-      "normalized_value": 1.471,
+      "normalized_value": 1.333,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5771,7 +6539,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 1.471,
+      "attention_score": 1.333,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5795,7 +6563,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 1.0,
-      "normalized_value": 1.471,
+      "normalized_value": 1.333,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5803,7 +6571,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 1.471,
+      "attention_score": 1.333,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5827,7 +6595,7 @@
       "source": "google",
       "signal_date": "2026-12-06",
       "raw_value": 1.0,
-      "normalized_value": 1.471,
+      "normalized_value": 1.333,
       "score_axis": "attention",
       "freshness_sla_days": 1,
       "age_days": 5,
@@ -5835,7 +6603,7 @@
       "proxy_type": null,
       "community": null,
       "signal_value": null,
-      "attention_score": 1.471,
+      "attention_score": 1.333,
       "conversion_proxy_score": null,
       "community_score": null,
       "required_field_gaps": [
@@ -5970,774 +6738,6 @@
         "source_url"
       ],
       "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:wikipedia:wikipedia:bitcoin:2026-12-05",
-      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
-      "keyword_pack_version": "2026.04",
-      "taxonomy": {
-        "vertical": "reference_attention",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "reference_attention",
-      "taxonomy_intent": "public_attention",
-      "keyword": "Bitcoin",
-      "channel": "wikipedia",
-      "source": "wikipedia",
-      "signal_date": "2026-12-05",
-      "raw_value": 7648.0,
-      "normalized_value": 21.428,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 21.428,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:wikipedia:wikipedia:world-wide-web:2026-12-05",
-      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
-      "keyword_pack_version": "2026.04",
-      "taxonomy": {
-        "vertical": "reference_attention",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "reference_attention",
-      "taxonomy_intent": "public_attention",
-      "keyword": "World Wide Web",
-      "channel": "wikipedia",
-      "source": "wikipedia",
-      "signal_date": "2026-12-05",
-      "raw_value": 4067.0,
-      "normalized_value": 11.395,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 11.395,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-ba46f25d1de9:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "로봇",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 2000.0,
-      "normalized_value": 10.0,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 10.0,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-ad677c8eeafa:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "땅집고",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 2000.0,
-      "normalized_value": 10.0,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 10.0,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:ufc:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "ufc",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 2000.0,
-      "normalized_value": 10.0,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 10.0,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:wikipedia:wikipedia:climate-change:2026-12-05",
-      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
-      "keyword_pack_version": "2026.04",
-      "taxonomy": {
-        "vertical": "reference_attention",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "reference_attention",
-      "taxonomy_intent": "public_attention",
-      "keyword": "Climate change",
-      "channel": "wikipedia",
-      "source": "wikipedia",
-      "signal_date": "2026-12-05",
-      "raw_value": 1265.0,
-      "normalized_value": 3.544,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 3.544,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-31618adeb2f6:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "이란",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 1000.0,
-      "normalized_value": 5.0,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 5.0,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-21c9f6e1f9f4:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "프로시노네 대 인테르",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 500.0,
-      "normalized_value": 2.5,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 2.5,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-2b1017eb3855:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "이호재",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 500.0,
-      "normalized_value": 2.5,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 2.5,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-9f90344adfd6:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "스포츠중계",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 500.0,
-      "normalized_value": 2.5,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 2.5,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-4f14ada139e8:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "노팅엄 포레스트 대 브라이턴",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 500.0,
-      "normalized_value": 2.5,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 2.5,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-69cd5bb7dc91:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "김병만",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 500.0,
-      "normalized_value": 2.5,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 2.5,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:wikipedia:wikipedia:electric-vehicle:2026-12-05",
-      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
-      "keyword_pack_version": "2026.04",
-      "taxonomy": {
-        "vertical": "reference_attention",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "reference_attention",
-      "taxonomy_intent": "public_attention",
-      "keyword": "Electric vehicle",
-      "channel": "wikipedia",
-      "source": "wikipedia",
-      "signal_date": "2026-12-05",
-      "raw_value": 256.0,
-      "normalized_value": 0.717,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 0.717,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-58e35df8b37a:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "이혜영",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 200.0,
-      "normalized_value": 1.0,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 1.0,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-dd57ec7b4968:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "아데산야",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 200.0,
-      "normalized_value": 1.0,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 1.0,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-828a008877b4:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "삼성바이오로직스",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 200.0,
-      "normalized_value": 1.0,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 1.0,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-ddc1a6a0b7e4:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "방탄소년단",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 200.0,
-      "normalized_value": 1.0,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 1.0,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-0b77454c1d83:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "단체교섭",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 200.0,
-      "normalized_value": 1.0,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 1.0,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-f9ad59c655bf:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "학교 폭력",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 100.0,
-      "normalized_value": 0.5,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 0.5,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-5d777c7ae602:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "코모",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 100.0,
-      "normalized_value": 0.5,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 0.5,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-3878fb913350:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "챔피언십",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 100.0,
-      "normalized_value": 0.5,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 0.5,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-6c62a197b368:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "정동영",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 100.0,
-      "normalized_value": 0.5,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 0.5,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-c586dd6abb5b:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "무료중계",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 100.0,
-      "normalized_value": 0.5,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 0.5,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
-    },
-    {
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:liga-inggris:2026-12-05",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword_pack_version": "2026.10",
-      "taxonomy": {
-        "vertical": "public_trending",
-        "intent": "public_attention"
-      },
-      "taxonomy_vertical": "public_trending",
-      "taxonomy_intent": "public_attention",
-      "keyword": "liga inggris",
-      "channel": "google_trending",
-      "source": "google_trending",
-      "signal_date": "2026-12-05",
-      "raw_value": 100.0,
-      "normalized_value": 0.5,
-      "score_axis": "attention",
-      "freshness_sla_days": 1,
-      "age_days": 6,
-      "freshness_status": "stale",
-      "proxy_type": null,
-      "community": null,
-      "signal_value": null,
-      "attention_score": 0.5,
-      "conversion_proxy_score": null,
-      "community_score": null,
-      "required_field_gaps": [
-        "source_url"
-      ],
-      "observation_count": 1
     }
   ],
   "daily_review_items": [
@@ -6766,6 +6766,17 @@
     {
       "reason": "missing_required_fields",
       "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:u-582a506896a6:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword": "왕즈이",
+      "channel": "google_trending",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
       "signal_key": "attention_signal:google-trends-rss:google-trending:u-dab56586734e:2026-12-11",
       "keyword_set_name": "Google Trends RSS",
       "keyword": "최정",
@@ -6777,9 +6788,75 @@
     {
       "reason": "missing_required_fields",
       "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:u-3cd416cea9ca:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword": "제임스 네일",
+      "channel": "google_trending",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:sk-kcc:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword": "서울 sk 대 부산 kcc",
+      "channel": "google_trending",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:u-fd0ed3b2333c:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword": "약수역",
+      "channel": "google_trending",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:u-d13c29023f16:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword": "삼성 갤럭시 폴드",
+      "channel": "google_trending",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:u-e0ebcbbfb999:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword": "박상원",
+      "channel": "google_trending",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
       "signal_key": "attention_signal:google-trends-rss:google-trending:u-3a63017f0247:2026-12-11",
       "keyword_set_name": "Google Trends RSS",
       "keyword": "대기 오염",
+      "channel": "google_trending",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:u-2a2ec06cef20:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword": "천천히 강렬하게",
       "channel": "google_trending",
       "required_field_gaps": [
         "source_url"
@@ -6832,6 +6909,17 @@
     {
       "reason": "missing_required_fields",
       "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:birkenstock:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword": "birkenstock",
+      "channel": "google_trending",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
       "signal_key": "attention_signal:google-trends-rss:google-trending:u-13004dd15515:2026-12-11",
       "keyword_set_name": "Google Trends RSS",
       "keyword": "위성락",
@@ -6854,9 +6942,86 @@
     {
       "reason": "missing_required_fields",
       "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:u-67e31348c484:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword": "경찰청",
+      "channel": "google_trending",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:google-trends-rss:google-trending:u-495caed1efac:2026-12-11",
+      "keyword_set_name": "Google Trends RSS",
+      "keyword": "경기남부경찰청",
+      "channel": "google_trending",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:youtube:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword": "YouTube",
+      "channel": "wikipedia",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:artificial-intelligence:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword": "Artificial intelligence",
+      "channel": "wikipedia",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:openai:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword": "OpenAI",
+      "channel": "wikipedia",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
       "signal_key": "attention_signal:wikipedia:wikipedia:world-wide-web:2026-12-10",
       "keyword_set_name": "Wikipedia 참조 관심 트렌드",
       "keyword": "World Wide Web",
+      "channel": "wikipedia",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:netflix:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword": "Netflix",
+      "channel": "wikipedia",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:south-korea:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword": "South Korea",
       "channel": "wikipedia",
       "required_field_gaps": [
         "source_url"
@@ -6876,10 +7041,87 @@
     {
       "reason": "missing_required_fields",
       "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:bitcoin:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword": "Bitcoin",
+      "channel": "wikipedia",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:python-programming-language:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword": "Python (programming language)",
+      "channel": "wikipedia",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:samsung:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword": "Samsung",
+      "channel": "wikipedia",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:climate-change:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword": "Climate change",
+      "channel": "wikipedia",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:seoul:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword": "Seoul",
+      "channel": "wikipedia",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
       "signal_key": "attention_signal:google-trends-rss:google-trending:u-d629d0b2e0b7:2026-12-10",
       "keyword_set_name": "Google Trends RSS",
       "keyword": "개인정보",
       "channel": "google_trending",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:machine-learning:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword": "Machine learning",
+      "channel": "wikipedia",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:k-pop:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword": "K-pop",
+      "channel": "wikipedia",
       "required_field_gaps": [
         "source_url"
       ]
@@ -6909,10 +7151,32 @@
     {
       "reason": "missing_required_fields",
       "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:e-commerce:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword": "E-commerce",
+      "channel": "wikipedia",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
       "signal_key": "attention_signal:google-trends-rss:google-trending:u-4fada90c5ef1:2026-12-10",
       "keyword_set_name": "Google Trends RSS",
       "keyword": "스타 벅스 노동조합",
       "channel": "google_trending",
+      "required_field_gaps": [
+        "source_url"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "attention_signal",
+      "signal_key": "attention_signal:wikipedia:wikipedia:electric-vehicle:2026-12-10",
+      "keyword_set_name": "Wikipedia 참조 관심 트렌드",
+      "keyword": "Electric vehicle",
+      "channel": "wikipedia",
       "required_field_gaps": [
         "source_url"
       ]
@@ -7018,246 +7282,6 @@
       "signal_key": "attention_signal:google-trends-rss:google-trending:u-dbae1f53ceeb:2026-12-09",
       "keyword_set_name": "Google Trends RSS",
       "keyword": "온누리상품권",
-      "channel": "google_trending",
-      "required_field_gaps": [
-        "source_url"
-      ]
-    },
-    {
-      "reason": "stale_signal",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-dbae1f53ceeb:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "channel": "google_trending",
-      "age_days": 2,
-      "freshness_sla_days": 1
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-e124b5ef7dee:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword": "에릭 센",
-      "channel": "google_trending",
-      "required_field_gaps": [
-        "source_url"
-      ]
-    },
-    {
-      "reason": "stale_signal",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-e124b5ef7dee:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "channel": "google_trending",
-      "age_days": 2,
-      "freshness_sla_days": 1
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:sds:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword": "삼성sds",
-      "channel": "google_trending",
-      "required_field_gaps": [
-        "source_url"
-      ]
-    },
-    {
-      "reason": "stale_signal",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:sds:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "channel": "google_trending",
-      "age_days": 2,
-      "freshness_sla_days": 1
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-61f29c9ca0c9:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword": "김광규",
-      "channel": "google_trending",
-      "required_field_gaps": [
-        "source_url"
-      ]
-    },
-    {
-      "reason": "stale_signal",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-61f29c9ca0c9:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "channel": "google_trending",
-      "age_days": 2,
-      "freshness_sla_days": 1
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-f90967a905b9:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword": "부산일보",
-      "channel": "google_trending",
-      "required_field_gaps": [
-        "source_url"
-      ]
-    },
-    {
-      "reason": "stale_signal",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-f90967a905b9:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "channel": "google_trending",
-      "age_days": 2,
-      "freshness_sla_days": 1
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-d642c7ae58d9:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword": "김세의",
-      "channel": "google_trending",
-      "required_field_gaps": [
-        "source_url"
-      ]
-    },
-    {
-      "reason": "stale_signal",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-d642c7ae58d9:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "channel": "google_trending",
-      "age_days": 2,
-      "freshness_sla_days": 1
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-46c12c2e4c39:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword": "이혼",
-      "channel": "google_trending",
-      "required_field_gaps": [
-        "source_url"
-      ]
-    },
-    {
-      "reason": "stale_signal",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-46c12c2e4c39:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "channel": "google_trending",
-      "age_days": 2,
-      "freshness_sla_days": 1
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-c6a1a77f4ae7:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword": "이용규",
-      "channel": "google_trending",
-      "required_field_gaps": [
-        "source_url"
-      ]
-    },
-    {
-      "reason": "stale_signal",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-c6a1a77f4ae7:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "channel": "google_trending",
-      "age_days": 2,
-      "freshness_sla_days": 1
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-42baafcd22de:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword": "타원곡선 암호",
-      "channel": "google_trending",
-      "required_field_gaps": [
-        "source_url"
-      ]
-    },
-    {
-      "reason": "stale_signal",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-42baafcd22de:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "channel": "google_trending",
-      "age_days": 2,
-      "freshness_sla_days": 1
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-b462e4cd12af:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword": "부총리",
-      "channel": "google_trending",
-      "required_field_gaps": [
-        "source_url"
-      ]
-    },
-    {
-      "reason": "stale_signal",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-b462e4cd12af:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "channel": "google_trending",
-      "age_days": 2,
-      "freshness_sla_days": 1
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-44fc6a98b6a5:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword": "일기예보",
-      "channel": "google_trending",
-      "required_field_gaps": [
-        "source_url"
-      ]
-    },
-    {
-      "reason": "stale_signal",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-44fc6a98b6a5:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "channel": "google_trending",
-      "age_days": 2,
-      "freshness_sla_days": 1
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-2aa522a3343e:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword": "이삭엔지니어링",
-      "channel": "google_trending",
-      "required_field_gaps": [
-        "source_url"
-      ]
-    },
-    {
-      "reason": "stale_signal",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-2aa522a3343e:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "channel": "google_trending",
-      "age_days": 2,
-      "freshness_sla_days": 1
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "attention_signal",
-      "signal_key": "attention_signal:google-trends-rss:google-trending:u-17:2026-12-09",
-      "keyword_set_name": "Google Trends RSS",
-      "keyword": "스페인 u-17 축구 국가대표팀",
       "channel": "google_trending",
       "required_field_gaps": [
         "source_url"
