@@ -6,6 +6,38 @@
   "matched_count": 200,
   "top_entities": [
     {
+      "name": "K-pop",
+      "count": 4
+    },
+    {
+      "name": "World Wide Web",
+      "count": 4
+    },
+    {
+      "name": "Samsung",
+      "count": 4
+    },
+    {
+      "name": "Netflix",
+      "count": 4
+    },
+    {
+      "name": "Bitcoin",
+      "count": 4
+    },
+    {
+      "name": "Climate change",
+      "count": 4
+    },
+    {
+      "name": "Electric vehicle",
+      "count": 4
+    },
+    {
+      "name": "E-commerce",
+      "count": 4
+    },
+    {
       "name": "YouTube",
       "count": 4
     },
@@ -30,40 +62,8 @@
       "count": 4
     },
     {
-      "name": "K-pop",
-      "count": 3
-    },
-    {
-      "name": "World Wide Web",
-      "count": 3
-    },
-    {
-      "name": "Samsung",
-      "count": 3
-    },
-    {
-      "name": "Netflix",
-      "count": 3
-    },
-    {
-      "name": "Bitcoin",
-      "count": 3
-    },
-    {
-      "name": "Climate change",
-      "count": 3
-    },
-    {
-      "name": "Electric vehicle",
-      "count": 3
-    },
-    {
-      "name": "E-commerce",
-      "count": 3
-    },
-    {
       "name": "Machine learning",
-      "count": 3
+      "count": 4
     },
     {
       "name": "한준호",
@@ -74,22 +74,22 @@
       "count": 2
     },
     {
-      "name": "집",
+      "name": "하루",
       "count": 1
     },
     {
-      "name": "김상식",
+      "name": "도경완",
       "count": 1
     },
     {
-      "name": "창고",
+      "name": "메이플 자유전직",
       "count": 1
     }
   ],
   "sources": {
-    "google_trending": 120,
-    "wikipedia": 51,
-    "google": 29
+    "google_trending": 129,
+    "wikipedia": 60,
+    "google": 11
   },
-  "generated_at": "2026-12-12T03:02:09.656545+00:00"
+  "generated_at": "2026-12-12T11:43:28.789904+00:00"
 }
