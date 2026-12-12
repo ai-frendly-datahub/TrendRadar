@@ -28,3 +28,63 @@
 {"keyword": "Hermes WebApp does not add folder or upload files functionalities", "platform": "stackexchange", "value": -8.0, "timestamp": "1796998921"}
 {"keyword": "How to feed PDF parsed JSON files to langchain document loaders?", "platform": "stackexchange", "value": -5.0, "timestamp": "1796996034"}
 {"keyword": "How do I round to the nearest hundred using the round() function?", "platform": "stackexchange", "value": 2.0, "timestamp": "1796951727"}
+{"keyword": "firejail can&#39;t clone when run from PHP", "platform": "stackexchange", "value": 1.0, "timestamp": "1797071504"}
+{"keyword": "How do I run libreoffice on a 1366x768 display", "platform": "stackexchange", "value": -2.0, "timestamp": "1797070980"}
+{"keyword": "How to properly implement interruptible waits and sleeps in an OS kernel?", "platform": "stackexchange", "value": 1.0, "timestamp": "1797073113"}
+{"keyword": "How to calculate image breakpoint in CSS or JavaScript?", "platform": "stackexchange", "value": 2.0, "timestamp": "1797066353"}
+{"keyword": "Passing arguments through objects", "platform": "stackexchange", "value": -2.0, "timestamp": "1797069251"}
+{"keyword": "Flutter SDK fails to initialize on Windows 11 due to Windows Device Guard blocking Dart", "platform": "stackexchange", "value": -7.0, "timestamp": "1797062864"}
+{"keyword": "How to download m3u8 but Missing Key-Pair-Id query parameter or cookie value", "platform": "stackexchange", "value": -5.0, "timestamp": "1797063761"}
+{"keyword": "How to design a flex/grid layout with aligned and content fitting columns?", "platform": "stackexchange", "value": 3.0, "timestamp": "1797049938"}
+{"keyword": "Remove - only within captured group of complete ISBN 10 or 13", "platform": "stackexchange", "value": 0.0, "timestamp": "1797045784"}
+{"keyword": "How to code my recreation of Conway&#39;s Game of Life in LIBGDX to check its neighbours and apply t", "platform": "stackexchange", "value": -2.0, "timestamp": "1797042923"}
+{"keyword": "Count consecutive values in a row, streak not broken by missing values", "platform": "stackexchange", "value": 5.0, "timestamp": "1797016595"}
+{"keyword": "UK VISA RULES 2027 January Implementation", "platform": "stackexchange", "value": -7.0, "timestamp": "1797038178"}
+{"keyword": "How to use 2d arrays to draw shapes in libgdx?", "platform": "stackexchange", "value": -5.0, "timestamp": "1797022315"}
+{"keyword": "Deleting the literal gateway.* route also removes sibling routes", "platform": "stackexchange", "value": 1.0, "timestamp": "1797041357"}
+{"keyword": "Windows Ribbon Framework (IUIFramework): combo box ItemsSource collection rejected with E_NOINTERFAC", "platform": "stackexchange", "value": 2.0, "timestamp": "1797004966"}
+{"keyword": "What are the difference between wcstok and wcscspn for scanning a sentence in C?", "platform": "stackexchange", "value": 6.0, "timestamp": "1796933061"}
+{"keyword": "How to feed PDF parsed JSON files to langchain document loaders?", "platform": "stackexchange", "value": -4.0, "timestamp": "1796996034"}
+{"keyword": "Percentage Calculator", "platform": "stackexchange", "value": -5.0, "timestamp": "1797020917"}
+{"keyword": "Installing petsc4py in a python environment hangs at Installing Backend Dependencies", "platform": "stackexchange", "value": 2.0, "timestamp": "1796981502"}
+{"keyword": "Pandas caching issue?", "platform": "stackexchange", "value": 1.0, "timestamp": "1796995857"}
+{"keyword": "Programming language that suits me as a &#39;skilled&#39; hobbyist programmer", "platform": "stackexchange", "value": -7.0, "timestamp": "1797024425"}
+{"keyword": "Array struct member that has a length defined by another struct member?", "platform": "stackexchange", "value": 4.0, "timestamp": "1796984131"}
+{"keyword": "create python module using swig", "platform": "stackexchange", "value": 2.0, "timestamp": "1797010428"}
+{"keyword": "How to break down repeated if statements", "platform": "stackexchange", "value": -2.0, "timestamp": "1796977756"}
+{"keyword": "Using old weights on a new model in PyTorch", "platform": "stackexchange", "value": 0.0, "timestamp": "1796983528"}
+{"keyword": "How to add bar dataset labels to x axis in chart.js 4?", "platform": "stackexchange", "value": 0.0, "timestamp": "1797022089"}
+{"keyword": "Should GitHub repo release numbers increment after a rebuild?", "platform": "stackexchange", "value": -5.0, "timestamp": "1797012636"}
+{"keyword": "iPhone Duo Launch Storyboard - Safe Area Issue", "platform": "stackexchange", "value": 0.0, "timestamp": "1797015143"}
+{"keyword": "How to pack and unpack a perl version string?", "platform": "stackexchange", "value": -2.0, "timestamp": "1796979456"}
+{"keyword": "ML.Net - introductory question using a 1 feature data set", "platform": "stackexchange", "value": -7.0, "timestamp": "1797022178"}
+{"keyword": "firejail can&#39;t clone when run from PHP", "platform": "stackexchange", "value": 1.0, "timestamp": "1797071504"}
+{"keyword": "How do I run libreoffice on a 1366x768 display", "platform": "stackexchange", "value": -2.0, "timestamp": "1797070980"}
+{"keyword": "How to properly implement interruptible waits and sleeps in an OS kernel?", "platform": "stackexchange", "value": 1.0, "timestamp": "1797073113"}
+{"keyword": "How to calculate image breakpoint in CSS or JavaScript?", "platform": "stackexchange", "value": 2.0, "timestamp": "1797066353"}
+{"keyword": "Passing arguments through objects", "platform": "stackexchange", "value": -2.0, "timestamp": "1797069251"}
+{"keyword": "Flutter SDK fails to initialize on Windows 11 due to Windows Device Guard blocking Dart", "platform": "stackexchange", "value": -7.0, "timestamp": "1797062864"}
+{"keyword": "How to download m3u8 but Missing Key-Pair-Id query parameter or cookie value", "platform": "stackexchange", "value": -5.0, "timestamp": "1797063761"}
+{"keyword": "How to design a flex/grid layout with aligned and content fitting columns?", "platform": "stackexchange", "value": 3.0, "timestamp": "1797049938"}
+{"keyword": "Remove - only within captured group of complete ISBN 10 or 13", "platform": "stackexchange", "value": 0.0, "timestamp": "1797045784"}
+{"keyword": "How to code my recreation of Conway&#39;s Game of Life in LIBGDX to check its neighbours and apply t", "platform": "stackexchange", "value": -2.0, "timestamp": "1797042923"}
+{"keyword": "Count consecutive values in a row, streak not broken by missing values", "platform": "stackexchange", "value": 5.0, "timestamp": "1797016595"}
+{"keyword": "UK VISA RULES 2027 January Implementation", "platform": "stackexchange", "value": -7.0, "timestamp": "1797038178"}
+{"keyword": "How to use 2d arrays to draw shapes in libgdx?", "platform": "stackexchange", "value": -5.0, "timestamp": "1797022315"}
+{"keyword": "Deleting the literal gateway.* route also removes sibling routes", "platform": "stackexchange", "value": 1.0, "timestamp": "1797041357"}
+{"keyword": "Windows Ribbon Framework (IUIFramework): combo box ItemsSource collection rejected with E_NOINTERFAC", "platform": "stackexchange", "value": 2.0, "timestamp": "1797004966"}
+{"keyword": "What are the difference between wcstok and wcscspn for scanning a sentence in C?", "platform": "stackexchange", "value": 6.0, "timestamp": "1796933061"}
+{"keyword": "How to feed PDF parsed JSON files to langchain document loaders?", "platform": "stackexchange", "value": -4.0, "timestamp": "1796996034"}
+{"keyword": "Percentage Calculator", "platform": "stackexchange", "value": -5.0, "timestamp": "1797020917"}
+{"keyword": "Installing petsc4py in a python environment hangs at Installing Backend Dependencies", "platform": "stackexchange", "value": 2.0, "timestamp": "1796981502"}
+{"keyword": "Pandas caching issue?", "platform": "stackexchange", "value": 1.0, "timestamp": "1796995857"}
+{"keyword": "Programming language that suits me as a &#39;skilled&#39; hobbyist programmer", "platform": "stackexchange", "value": -7.0, "timestamp": "1797024425"}
+{"keyword": "Array struct member that has a length defined by another struct member?", "platform": "stackexchange", "value": 4.0, "timestamp": "1796984131"}
+{"keyword": "create python module using swig", "platform": "stackexchange", "value": 2.0, "timestamp": "1797010428"}
+{"keyword": "How to break down repeated if statements", "platform": "stackexchange", "value": -2.0, "timestamp": "1796977756"}
+{"keyword": "Using old weights on a new model in PyTorch", "platform": "stackexchange", "value": 0.0, "timestamp": "1796983528"}
+{"keyword": "How to add bar dataset labels to x axis in chart.js 4?", "platform": "stackexchange", "value": 0.0, "timestamp": "1797022089"}
+{"keyword": "Should GitHub repo release numbers increment after a rebuild?", "platform": "stackexchange", "value": -5.0, "timestamp": "1797012636"}
+{"keyword": "iPhone Duo Launch Storyboard - Safe Area Issue", "platform": "stackexchange", "value": 0.0, "timestamp": "1797015143"}
+{"keyword": "How to pack and unpack a perl version string?", "platform": "stackexchange", "value": -2.0, "timestamp": "1796979456"}
+{"keyword": "ML.Net - introductory question using a 1 feature data set", "platform": "stackexchange", "value": -7.0, "timestamp": "1797022178"}
